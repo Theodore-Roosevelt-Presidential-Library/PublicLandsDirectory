@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T09:33:47.170Z",
+  "generated": "2026-12-14T09:39:52.113Z",
   "source": "Recreation.gov",
-  "count": 1075,
+  "count": 1072,
   "sites": {
     "adams-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/2555",
@@ -66,6 +66,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "alamosa-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1257",
+      "name": "Alamosa National Wildlife Refuge",
+      "id": "1257",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "alaska-maritime-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1258",
       "name": "Alaska Maritime National Wildlife Refuge",
@@ -77,13 +84,6 @@
       "url": "https://www.recreation.gov/gateways/1259",
       "name": "Alaska Peninsula National Wildlife Refuge",
       "id": "1259",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "alamosa-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1257",
-      "name": "Alamosa National Wildlife Refuge",
-      "id": "1257",
       "reservable": false,
       "campgrounds": 0
     },
@@ -108,19 +108,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "alibates-flint-quarries-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2560",
-      "name": "Alibates Flint Quarries National Monument",
-      "id": "2560",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "allegheny-national-forest": {
       "url": "https://www.recreation.gov/gateways/1088",
       "name": "Allegheny National Forest",
       "id": "1088",
       "reservable": true,
       "campgrounds": 17
+    },
+    "alibates-flint-quarries-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2560",
+      "name": "Alibates Flint Quarries National Monument",
+      "id": "2560",
+      "reservable": false,
+      "campgrounds": 0
     },
     "allegheny-portage-railroad-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2561",
@@ -150,19 +150,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "american-memorial-park": {
-      "url": "https://www.recreation.gov/gateways/2563",
-      "name": "American Memorial Park",
-      "id": "2563",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "amistad-national-recreation-area": {
       "url": "https://www.recreation.gov/gateways/2562",
       "name": "Amistad National Recreation Area",
       "id": "2562",
       "reservable": true,
       "campgrounds": 3
+    },
+    "american-memorial-park": {
+      "url": "https://www.recreation.gov/gateways/2563",
+      "name": "American Memorial Park",
+      "id": "2563",
+      "reservable": false,
+      "campgrounds": 0
     },
     "anacostia-park": {
       "url": "https://www.recreation.gov/gateways/2564",
@@ -206,19 +206,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "antioch-dunes-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/3938",
-      "name": "Antioch Dunes National Wildlife Refuge",
-      "id": "3938",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "antietam-national-battlefield": {
       "url": "https://www.recreation.gov/gateways/2569",
       "name": "Antietam National Battlefield",
       "id": "2569",
       "reservable": true,
       "campgrounds": 1
+    },
+    "antioch-dunes-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/3938",
+      "name": "Antioch Dunes National Wildlife Refuge",
+      "id": "3938",
+      "reservable": false,
+      "campgrounds": 0
     },
     "apache-national-forest": {
       "url": "https://www.recreation.gov/gateways/122",
@@ -284,14 +284,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "arapaho-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1051",
-      "name": "Arapaho & Roosevelt National Forests Pawnee NG",
-      "id": "1051",
-      "reservable": true,
-      "campgrounds": 53,
-      "shared": true
-    },
     "apalachicola-national-forest": {
       "url": "https://www.recreation.gov/gateways/1039",
       "name": "National Forests in Florida",
@@ -300,13 +292,6 @@
       "campgrounds": 25,
       "shared": true
     },
-    "arlington-house-the-robert-e-lee-memorial": {
-      "url": "https://www.recreation.gov/gateways/13907",
-      "name": "Arlington House, The Robert  E. Lee Memorial",
-      "id": "13907",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "arkansas-post-national-memorial": {
       "url": "https://www.recreation.gov/gateways/2575",
       "name": "Arkansas Post National Memorial",
@@ -314,17 +299,24 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "arrowwood-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1276",
-      "name": "Arrowwood National Wildlife Refuge",
-      "id": "1276",
-      "reservable": false,
+    "arlington-house-the-robert-e-lee-memorial": {
+      "url": "https://www.recreation.gov/gateways/13907",
+      "name": "Arlington House, The Robert  E. Lee Memorial",
+      "id": "13907",
+      "reservable": true,
       "campgrounds": 0
     },
     "aroostook-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4017",
       "name": "Aroostook National Wildlife Refuge",
       "id": "4017",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "arrowwood-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1276",
+      "name": "Arrowwood National Wildlife Refuge",
+      "id": "1276",
       "reservable": false,
       "campgrounds": 0
     },
@@ -363,17 +355,17 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "atchafalaya-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1280",
-      "name": "Atchafalaya National Wildlife Refuge",
-      "id": "1280",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "attwater-prairie-chicken-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1281",
       "name": "Attwater Prairie Chicken National Wildlife Refuge",
       "id": "1281",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "atchafalaya-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1280",
+      "name": "Atchafalaya National Wildlife Refuge",
+      "id": "1280",
       "reservable": false,
       "campgrounds": 0
     },
@@ -510,19 +502,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "bear-valley-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1294",
-      "name": "Bear Valley National Wildlife Refuge",
-      "id": "1294",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "bears-ears-national-monument": {
       "url": "https://www.recreation.gov/gateways/16442",
       "name": "Bears Ears National Monument",
       "id": "16442",
       "reservable": true,
       "campgrounds": 7
+    },
+    "bear-valley-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1294",
+      "name": "Bear Valley National Wildlife Refuge",
+      "id": "1294",
+      "reservable": false,
+      "campgrounds": 0
     },
     "beaver-dam-wash-national-conservation-area": {
       "url": "https://www.recreation.gov/gateways/16200",
@@ -546,6 +538,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "belmont-paul-womens-equality-national-monument": {
+      "url": "https://www.recreation.gov/gateways/14522",
+      "name": "Belmont-Paul Women's Equality National Monument",
+      "id": "14522",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "bents-old-fort-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2583",
       "name": "Bent's Old Fort National Historic Site",
@@ -553,10 +552,10 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "belmont-paul-womens-equality-national-monument": {
-      "url": "https://www.recreation.gov/gateways/14522",
-      "name": "Belmont-Paul Women's Equality National Monument",
-      "id": "14522",
+    "benton-lake-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1296",
+      "name": "Benton Lake National Wildlife Refuge",
+      "id": "1296",
       "reservable": false,
       "campgrounds": 0
     },
@@ -567,13 +566,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "benton-lake-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1296",
-      "name": "Benton Lake National Wildlife Refuge",
-      "id": "1296",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "big-bend-national-park": {
       "url": "https://www.recreation.gov/gateways/2584",
       "name": "Big Bend National Park",
@@ -581,17 +573,17 @@
       "reservable": true,
       "campgrounds": 6
     },
-    "big-boggy-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1298",
-      "name": "Big Boggy National Wildlife Refuge",
-      "id": "1298",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "big-branch-marsh-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1299",
       "name": "Big Branch Marsh National Wildlife Refuge",
       "id": "1299",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "big-boggy-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1298",
+      "name": "Big Boggy National Wildlife Refuge",
+      "id": "1298",
       "reservable": false,
       "campgrounds": 0
     },
@@ -679,6 +671,14 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "bienville-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1044",
+      "name": "National Forests in Mississippi",
+      "id": "1044",
+      "reservable": true,
+      "campgrounds": 10,
+      "shared": true
+    },
     "birmingham-civil-rights-national-monument": {
       "url": "https://www.recreation.gov/gateways/14907",
       "name": "Birmingham Civil Rights National Monument",
@@ -735,14 +735,6 @@
       "reservable": true,
       "campgrounds": 33
     },
-    "bienville-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1044",
-      "name": "National Forests in Mississippi",
-      "id": "1044",
-      "reservable": true,
-      "campgrounds": 10,
-      "shared": true
-    },
     "black-rock-desert-high-rock-canyon-emigrant-trails-national-conservation-area": {
       "url": "https://www.recreation.gov/gateways/1817",
       "name": "Black Rock Desert-High Rock Canyon Emigrant Trails National Conservation Area",
@@ -785,19 +777,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "blue-ridge-parkway": {
-      "url": "https://www.recreation.gov/gateways/2593",
-      "name": "Blue Ridge Parkway",
-      "id": "2593",
-      "reservable": true,
-      "campgrounds": 11
-    },
     "blue-ridge-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3940",
       "name": "Blue Ridge National Wildlife Refuge",
       "id": "3940",
       "reservable": false,
       "campgrounds": 0
+    },
+    "blue-ridge-parkway": {
+      "url": "https://www.recreation.gov/gateways/2593",
+      "name": "Blue Ridge Parkway",
+      "id": "2593",
+      "reservable": true,
+      "campgrounds": 11
     },
     "bluestone-national-scenic-river": {
       "url": "https://www.recreation.gov/gateways/2594",
@@ -940,19 +932,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "bryce-canyon-national-park": {
-      "url": "https://www.recreation.gov/gateways/2599",
-      "name": "Bryce Canyon National Park",
-      "id": "2599",
-      "reservable": true,
-      "campgrounds": 2
-    },
     "buck-island-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1321",
       "name": "Buck Island National Wildlife Refuge",
       "id": "1321",
       "reservable": false,
       "campgrounds": 0
+    },
+    "bryce-canyon-national-park": {
+      "url": "https://www.recreation.gov/gateways/2599",
+      "name": "Bryce Canyon National Park",
+      "id": "2599",
+      "reservable": true,
+      "campgrounds": 2
     },
     "buck-island-reef-national-monument": {
       "url": "https://www.recreation.gov/gateways/2603",
@@ -968,19 +960,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "buffalo-national-river": {
-      "url": "https://www.recreation.gov/gateways/2602",
-      "name": "Buffalo National River",
-      "id": "2602",
-      "reservable": true,
-      "campgrounds": 8
-    },
     "buffalo-lake-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3915",
       "name": "Buffalo Lake National Wildlife Refuge",
       "id": "3915",
       "reservable": false,
       "campgrounds": 0
+    },
+    "buffalo-national-river": {
+      "url": "https://www.recreation.gov/gateways/2602",
+      "name": "Buffalo National River",
+      "id": "2602",
+      "reservable": true,
+      "campgrounds": 8
     },
     "butterfield-overland-national-historic-trail": {
       "url": "https://www.recreation.gov/gateways/10278453",
@@ -996,18 +988,18 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "cabo-rojo-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1325",
-      "name": "Cabo Rojo National Wildlife Refuge",
-      "id": "1325",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "cabrillo-national-monument": {
       "url": "https://www.recreation.gov/gateways/2604",
       "name": "Cabrillo National Monument",
       "id": "2604",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "cabo-rojo-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1325",
+      "name": "Cabo Rojo National Wildlife Refuge",
+      "id": "1325",
+      "reservable": false,
       "campgrounds": 0
     },
     "cache-river-national-wildlife-refuge": {
@@ -1193,6 +1185,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "carl-sandburg-home-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2619",
+      "name": "Carl Sandburg Home National Historic Site",
+      "id": "2619",
+      "reservable": true,
+      "campgrounds": 0
+    },
     "caribou-national-forest": {
       "url": "https://www.recreation.gov/gateways/1024",
       "name": "Caribou-Targhee National Forest",
@@ -1201,10 +1200,10 @@
       "campgrounds": 53,
       "shared": true
     },
-    "carl-sandburg-home-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2619",
-      "name": "Carl Sandburg Home National Historic Site",
-      "id": "2619",
+    "carlsbad-caverns-national-park": {
+      "url": "https://www.recreation.gov/gateways/2622",
+      "name": "Carlsbad Caverns National Park",
+      "id": "2622",
       "reservable": true,
       "campgrounds": 0
     },
@@ -1215,17 +1214,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "carlsbad-caverns-national-park": {
-      "url": "https://www.recreation.gov/gateways/2622",
-      "name": "Carlsbad Caverns National Park",
-      "id": "2622",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "carolina-sandhills-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1336",
       "name": "Carolina Sandhills National Wildlife Refuge",
       "id": "1336",
+      "reservable": true,
+      "campgrounds": 0
+    },
+    "carrizo-plain-national-monument": {
+      "url": "https://www.recreation.gov/gateways/3112",
+      "name": "Carrizo Plain National Monument",
+      "id": "3112",
       "reservable": true,
       "campgrounds": 0
     },
@@ -1235,13 +1234,6 @@
       "id": "1097",
       "reservable": true,
       "campgrounds": 11
-    },
-    "carrizo-plain-national-monument": {
-      "url": "https://www.recreation.gov/gateways/3112",
-      "name": "Carrizo Plain National Monument",
-      "id": "3112",
-      "reservable": true,
-      "campgrounds": 0
     },
     "carter-g-woodson-home-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/13909",
@@ -1257,6 +1249,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "castillo-de-san-marcos-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2620",
+      "name": "Castillo De San Marcos National Monument",
+      "id": "2620",
+      "reservable": true,
+      "campgrounds": 0
+    },
     "cascade-siskiyou-national-monument": {
       "url": "https://www.recreation.gov/gateways/3119",
       "name": "Cascade-Siskiyou National Monument",
@@ -1264,11 +1263,11 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "castillo-de-san-marcos-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2620",
-      "name": "Castillo De San Marcos National Monument",
-      "id": "2620",
-      "reservable": true,
+    "castle-mountains-national-monument": {
+      "url": "https://www.recreation.gov/gateways/14520",
+      "name": "Castle Mountains National Monument",
+      "id": "14520",
+      "reservable": false,
       "campgrounds": 0
     },
     "castle-clinton-national-monument": {
@@ -1282,13 +1281,6 @@
       "url": "https://www.recreation.gov/gateways/3934",
       "name": "Castle Rock National Wildlife Refuge",
       "id": "3934",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "castle-mountains-national-monument": {
-      "url": "https://www.recreation.gov/gateways/14520",
-      "name": "Castle Mountains National Monument",
-      "id": "14520",
       "reservable": false,
       "campgrounds": 0
     },
@@ -1320,13 +1312,6 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "cedar-island-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1338",
-      "name": "Cedar Island National Wildlife Refuge",
-      "id": "1338",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "cedar-creek-and-belle-grove-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/3138",
       "name": "Cedar Creek & Belle Grove National Historical Park",
@@ -1338,6 +1323,13 @@
       "url": "https://www.recreation.gov/gateways/1339",
       "name": "Cedar Keys National Wildlife Refuge",
       "id": "1339",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "cedar-island-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1338",
+      "name": "Cedar Island National Wildlife Refuge",
+      "id": "1338",
       "reservable": false,
       "campgrounds": 0
     },
@@ -1362,13 +1354,6 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "channel-islands-national-park": {
-      "url": "https://www.recreation.gov/gateways/2631",
-      "name": "Channel Islands National Park",
-      "id": "2631",
-      "reservable": true,
-      "campgrounds": 8
-    },
     "challis-national-forest": {
       "url": "https://www.recreation.gov/gateways/1026",
       "name": "Salmon-Challis National Forest",
@@ -1384,6 +1369,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "channel-islands-national-park": {
+      "url": "https://www.recreation.gov/gateways/2631",
+      "name": "Channel Islands National Park",
+      "id": "2631",
+      "reservable": true,
+      "campgrounds": 8
+    },
     "charles-m-russell-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1341",
       "name": "Charles M. Russell National Wildlife Refuge",
@@ -1398,13 +1390,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "charles-young-buffalo-soldiers-national-monument": {
-      "url": "https://www.recreation.gov/gateways/13911",
-      "name": "Charles Young Buffalo Soldiers National Monument",
-      "id": "13911",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "chase-lake-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1343",
       "name": "Chase Lake National Wildlife Refuge",
@@ -1416,6 +1401,13 @@
       "url": "https://www.recreation.gov/gateways/1345",
       "name": "Chassahowitzka National Wildlife Refuge",
       "id": "1345",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "charles-young-buffalo-soldiers-national-monument": {
+      "url": "https://www.recreation.gov/gateways/13911",
+      "name": "Charles Young Buffalo Soldiers National Monument",
+      "id": "13911",
       "reservable": false,
       "campgrounds": 0
     },
@@ -1561,13 +1553,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "clarence-cannon-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1351",
-      "name": "Clarence Cannon National Wildlife Refuge",
-      "id": "1351",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "clarks-river-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4059",
       "name": "Clarks River National Wildlife Refuge",
@@ -1575,10 +1560,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "clearwater-national-forest": {
-      "url": "https://www.recreation.gov/gateways/14488",
-      "name": "Clearwater National Forest",
-      "id": "14488",
+    "clarence-cannon-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1351",
+      "name": "Clarence Cannon National Wildlife Refuge",
+      "id": "1351",
       "reservable": false,
       "campgrounds": 0
     },
@@ -1586,6 +1571,13 @@
       "url": "https://www.recreation.gov/gateways/1352",
       "name": "Clear Lake National Wildlife Refuge",
       "id": "1352",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "clearwater-national-forest": {
+      "url": "https://www.recreation.gov/gateways/14488",
+      "name": "Clearwater National Forest",
+      "id": "14488",
       "reservable": false,
       "campgrounds": 0
     },
@@ -1710,14 +1702,6 @@
       "campgrounds": 101,
       "shared": true
     },
-    "conecuh-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1699",
-      "name": "National Forests in Alabama",
-      "id": "1699",
-      "reservable": true,
-      "campgrounds": 4,
-      "shared": true
-    },
     "conscience-point-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3998",
       "name": "Conscience Point National Wildlife Refuge",
@@ -1766,6 +1750,14 @@
       "id": "1358",
       "reservable": true,
       "campgrounds": 1
+    },
+    "conecuh-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1699",
+      "name": "National Forests in Alabama",
+      "id": "1699",
+      "reservable": true,
+      "campgrounds": 4,
+      "shared": true
     },
     "crane-meadows-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1359",
@@ -1865,7 +1857,15 @@
       "name": "Curecanti National Recreation Area",
       "id": "2651",
       "reservable": true,
-      "campgrounds": 8
+      "campgrounds": 9
+    },
+    "croatan-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1045",
+      "name": "National Forests in North Carolina",
+      "id": "1045",
+      "reservable": true,
+      "campgrounds": 38,
+      "shared": true
     },
     "currituck-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1367",
@@ -1880,14 +1880,6 @@
       "id": "1015",
       "reservable": false,
       "campgrounds": 0
-    },
-    "croatan-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1045",
-      "name": "National Forests in North Carolina",
-      "id": "1045",
-      "reservable": true,
-      "campgrounds": 38,
-      "shared": true
     },
     "cuyahoga-valley-national-park": {
       "url": "https://www.recreation.gov/gateways/2652",
@@ -1989,6 +1981,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "delta-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1374",
+      "name": "Delta National Wildlife Refuge",
+      "id": "1374",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "delta-national-forest": {
       "url": "https://www.recreation.gov/gateways/1044",
       "name": "National Forests in Mississippi",
@@ -1996,13 +1995,6 @@
       "reservable": true,
       "campgrounds": 10,
       "shared": true
-    },
-    "delta-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1374",
-      "name": "Delta National Wildlife Refuge",
-      "id": "1374",
-      "reservable": false,
-      "campgrounds": 0
     },
     "denali-national-park-and-preserve": {
       "url": "https://www.recreation.gov/gateways/2658",
@@ -2081,19 +2073,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "driftless-area-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1381",
-      "name": "Driftless Area National Wildlife Refuge",
-      "id": "1381",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "dry-tortugas-national-park": {
       "url": "https://www.recreation.gov/gateways/2665",
       "name": "Dry Tortugas National Park",
       "id": "2665",
       "reservable": true,
       "campgrounds": 1
+    },
+    "driftless-area-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1381",
+      "name": "Driftless Area National Wildlife Refuge",
+      "id": "1381",
+      "reservable": false,
+      "campgrounds": 0
     },
     "dungeness-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1382",
@@ -2116,17 +2108,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "eastern-shore-of-virginia-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1385",
-      "name": "Eastern Shore of Virginia National Wildlife Refuge",
-      "id": "1385",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "ebeys-landing-national-historical-reserve": {
       "url": "https://www.recreation.gov/gateways/2666",
       "name": "Ebey's Landing National Historical Reserve",
       "id": "2666",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "eastern-shore-of-virginia-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1385",
+      "name": "Eastern Shore of Virginia National Wildlife Refuge",
+      "id": "1385",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2144,6 +2136,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "egmont-key-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1387",
+      "name": "Egmont Key National Wildlife Refuge",
+      "id": "1387",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "effigy-mounds-national-monument": {
       "url": "https://www.recreation.gov/gateways/2669",
       "name": "Effigy Mounds National Monument",
@@ -2158,10 +2157,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "egmont-key-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1387",
-      "name": "Egmont Key National Wildlife Refuge",
-      "id": "1387",
+    "dominguez-escalante-national-conservation-area": {
+      "url": "https://www.recreation.gov/gateways/14564",
+      "name": "Dominguez-Escalante National Conservation Area",
+      "id": "14564",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2186,17 +2185,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "el-malpais-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2672",
-      "name": "El Malpais National Monument",
-      "id": "2672",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "el-morro-national-monument": {
       "url": "https://www.recreation.gov/gateways/2673",
       "name": "El Morro National Monument",
       "id": "2673",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "el-malpais-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2672",
+      "name": "El Malpais National Monument",
+      "id": "2672",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2221,10 +2220,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "dominguez-escalante-national-conservation-area": {
-      "url": "https://www.recreation.gov/gateways/14564",
-      "name": "Dominguez-Escalante National Conservation Area",
-      "id": "14564",
+    "ellicott-slough-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/3937",
+      "name": "Ellicott Slough National Wildlife Refuge",
+      "id": "3937",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2242,13 +2241,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "ellicott-slough-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/3937",
-      "name": "Ellicott Slough National Wildlife Refuge",
-      "id": "3937",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "emiquon-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1389",
       "name": "Emiquon National Wildlife Refuge",
@@ -2263,17 +2255,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "erie-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1390",
-      "name": "Erie National Wildlife Refuge",
-      "id": "1390",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "ernest-f-hollings-ace-basin-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1255",
       "name": "Ernest F. Hollings Ace Basin National Wildlife Refuge",
       "id": "1255",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "erie-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1390",
+      "name": "Erie National Wildlife Refuge",
+      "id": "1390",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2305,17 +2297,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "featherstone-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/4039",
-      "name": "Featherstone National Wildlife Refuge",
-      "id": "4039",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "farallon-islands-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3936",
       "name": "Farallon Islands National Wildlife Refuge",
       "id": "3936",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "featherstone-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/4039",
+      "name": "Featherstone National Wildlife Refuge",
+      "id": "4039",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2326,6 +2318,13 @@
       "reservable": true,
       "campgrounds": 0
     },
+    "felsenthal-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1393",
+      "name": "Felsenthal National Wildlife Refuge",
+      "id": "1393",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "fern-cave-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1395",
       "name": "Fern Cave National Wildlife Refuge",
@@ -2333,10 +2332,10 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "felsenthal-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1393",
-      "name": "Felsenthal National Wildlife Refuge",
-      "id": "1393",
+    "finger-lakes-national-forest": {
+      "url": "https://www.recreation.gov/gateways/2023",
+      "name": "Finger Lakes National Forest",
+      "id": "2023",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2347,11 +2346,11 @@
       "reservable": true,
       "campgrounds": 3
     },
-    "finger-lakes-national-forest": {
-      "url": "https://www.recreation.gov/gateways/2023",
-      "name": "Finger Lakes National Forest",
-      "id": "2023",
-      "reservable": false,
+    "fish-springs-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/3917",
+      "name": "Fish Springs National Wildlife Refuge",
+      "id": "3917",
+      "reservable": true,
       "campgrounds": 0
     },
     "first-ladies-national-historic-site": {
@@ -2359,13 +2358,6 @@
       "name": "First Ladies National Historic Site",
       "id": "13926",
       "reservable": false,
-      "campgrounds": 0
-    },
-    "fish-springs-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/3917",
-      "name": "Fish Springs National Wildlife Refuge",
-      "id": "3917",
-      "reservable": true,
       "campgrounds": 0
     },
     "first-state-national-historical-park": {
@@ -2387,7 +2379,7 @@
       "name": "Fishlake National Forest",
       "id": "1032",
       "reservable": true,
-      "campgrounds": 28
+      "campgrounds": 30
     },
     "flathead-national-forest": {
       "url": "https://www.recreation.gov/gateways/1016",
@@ -2473,13 +2465,6 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "fort-laramie-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2692",
-      "name": "Fort Laramie National Historic Site",
-      "id": "2692",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "fort-foote-park": {
       "url": "https://www.recreation.gov/gateways/4072",
       "name": "Fort Foote Park",
@@ -2487,10 +2472,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "fort-larned-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2693",
-      "name": "Fort Larned National Historic Site",
-      "id": "2693",
+    "fort-laramie-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2692",
+      "name": "Fort Laramie National Historic Site",
+      "id": "2692",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2498,6 +2483,13 @@
       "url": "https://www.recreation.gov/gateways/2691",
       "name": "Fort Frederica National Monument",
       "id": "2691",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "fort-larned-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2693",
+      "name": "Fort Larned National Historic Site",
+      "id": "2693",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2522,17 +2514,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "fort-niobrara-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1398",
-      "name": "Fort Niobrara National Wildlife Refuge",
-      "id": "1398",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "fort-necessity-national-battlefield": {
       "url": "https://www.recreation.gov/gateways/2697",
       "name": "Fort Necessity National Battlefield",
       "id": "2697",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "fort-niobrara-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1398",
+      "name": "Fort Niobrara National Wildlife Refuge",
+      "id": "1398",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2543,17 +2535,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "fort-pulaski-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2699",
-      "name": "Fort Pulaski National Monument",
-      "id": "2699",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "fort-point-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2698",
       "name": "Fort Point National Historic Site",
       "id": "2698",
+      "reservable": true,
+      "campgrounds": 0
+    },
+    "fort-pulaski-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2699",
+      "name": "Fort Pulaski National Monument",
+      "id": "2699",
       "reservable": true,
       "campgrounds": 0
     },
@@ -2592,17 +2584,10 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "fort-vancouver-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2708",
-      "name": "Fort Vancouver National Historic Site",
-      "id": "2708",
-      "reservable": true,
-      "campgrounds": 0
-    },
-    "fort-union-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2706",
-      "name": "Fort Union National Monument",
-      "id": "2706",
+    "fort-union-trading-post-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/13930",
+      "name": "Fort Union Trading Post National Historic Site",
+      "id": "13930",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2613,17 +2598,24 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "fort-union-trading-post-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/13930",
-      "name": "Fort Union Trading Post National Historic Site",
-      "id": "13930",
+    "fort-union-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2706",
+      "name": "Fort Union National Monument",
+      "id": "2706",
       "reservable": false,
       "campgrounds": 0
     },
-    "fossil-butte-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2685",
-      "name": "Fossil Butte National Monument",
-      "id": "2685",
+    "fort-vancouver-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2708",
+      "name": "Fort Vancouver National Historic Site",
+      "id": "2708",
+      "reservable": true,
+      "campgrounds": 0
+    },
+    "frances-perkins-national-monument": {
+      "url": "https://www.recreation.gov/gateways/10342616",
+      "name": "Frances Perkins National Monument",
+      "id": "10342616",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2634,10 +2626,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "frances-perkins-national-monument": {
-      "url": "https://www.recreation.gov/gateways/10342616",
-      "name": "Frances Perkins National Monument",
-      "id": "10342616",
+    "fossil-butte-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2685",
+      "name": "Fossil Butte National Monument",
+      "id": "2685",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2727,18 +2719,18 @@
       "reservable": true,
       "campgrounds": 4
     },
-    "general-grant-national-memorial": {
-      "url": "https://www.recreation.gov/gateways/13932",
-      "name": "General Grant National Memorial",
-      "id": "13932",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "gauley-river-national-recreation-area": {
       "url": "https://www.recreation.gov/gateways/2717",
       "name": "Gauley River National Recreation Area",
       "id": "2717",
       "reservable": false,
+      "campgrounds": 0
+    },
+    "general-grant-national-memorial": {
+      "url": "https://www.recreation.gov/gateways/13932",
+      "name": "General Grant National Memorial",
+      "id": "13932",
+      "reservable": true,
       "campgrounds": 0
     },
     "george-washington-birthplace-national-monument": {
@@ -2755,19 +2747,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "george-washington-memorial-parkway": {
-      "url": "https://www.recreation.gov/gateways/2746",
-      "name": "George Washington Memorial Parkway",
-      "id": "2746",
-      "reservable": true,
-      "campgrounds": 1
-    },
     "george-washington-carver-national-monument": {
       "url": "https://www.recreation.gov/gateways/2745",
       "name": "George Washington Carver National Monument",
       "id": "2745",
       "reservable": false,
       "campgrounds": 0
+    },
+    "george-washington-memorial-parkway": {
+      "url": "https://www.recreation.gov/gateways/2746",
+      "name": "George Washington Memorial Parkway",
+      "id": "2746",
+      "reservable": true,
+      "campgrounds": 1
     },
     "gettysburg-national-military-park": {
       "url": "https://www.recreation.gov/gateways/2722",
@@ -2791,17 +2783,17 @@
       "reservable": true,
       "campgrounds": 41
     },
-    "gila-cliff-dwellings-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2724",
-      "name": "Gila Cliff Dwellings National Monument",
-      "id": "2724",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "gila-box-riparian-national-conservation-area": {
       "url": "https://www.recreation.gov/gateways/2045",
       "name": "Gila Box Riparian National Conservation Area",
       "id": "2045",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "gila-cliff-dwellings-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2724",
+      "name": "Gila Cliff Dwellings National Monument",
+      "id": "2724",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2811,13 +2803,6 @@
       "id": "1099",
       "reservable": true,
       "campgrounds": 4
-    },
-    "glacier-national-park": {
-      "url": "https://www.recreation.gov/gateways/2725",
-      "name": "Glacier National Park",
-      "id": "2725",
-      "reservable": true,
-      "campgrounds": 9
     },
     "glacier-bay-national-park-and-preserve": {
       "url": "https://www.recreation.gov/gateways/2726",
@@ -2832,6 +2817,13 @@
       "id": "2727",
       "reservable": true,
       "campgrounds": 0
+    },
+    "glacier-national-park": {
+      "url": "https://www.recreation.gov/gateways/2725",
+      "name": "Glacier National Park",
+      "id": "2725",
+      "reservable": true,
+      "campgrounds": 9
     },
     "glen-echo-park": {
       "url": "https://www.recreation.gov/gateways/2729",
@@ -2861,18 +2853,18 @@
       "reservable": true,
       "campgrounds": 4
     },
-    "governors-island-national-monument": {
-      "url": "https://www.recreation.gov/gateways/13937",
-      "name": "Governors Island National Monument",
-      "id": "13937",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "golden-spike-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/13936",
       "name": "Golden Spike National Historical Park",
       "id": "13936",
       "reservable": false,
+      "campgrounds": 0
+    },
+    "governors-island-national-monument": {
+      "url": "https://www.recreation.gov/gateways/13937",
+      "name": "Governors Island National Monument",
+      "id": "13937",
+      "reservable": true,
       "campgrounds": 0
     },
     "grand-bay-national-wildlife-refuge": {
@@ -2889,13 +2881,6 @@
       "reservable": true,
       "campgrounds": 3
     },
-    "grand-cote-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1401",
-      "name": "Grand Cote National Wildlife Refuge",
-      "id": "1401",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "grand-canyon-parashant-national-monument": {
       "url": "https://www.recreation.gov/gateways/2854",
       "name": "Grand Canyon-Parashant National Monument",
@@ -2903,10 +2888,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "grand-portage-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2737",
-      "name": "Grand Portage National Monument",
-      "id": "2737",
+    "grand-cote-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1401",
+      "name": "Grand Cote National Wildlife Refuge",
+      "id": "1401",
       "reservable": false,
       "campgrounds": 0
     },
@@ -2918,12 +2903,12 @@
       "campgrounds": 48,
       "shared": true
     },
-    "grand-teton-national-park": {
-      "url": "https://www.recreation.gov/gateways/13525",
-      "name": "Grand Teton National Park",
-      "id": "13525",
-      "reservable": true,
-      "campgrounds": 9
+    "grand-portage-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2737",
+      "name": "Grand Portage National Monument",
+      "id": "2737",
+      "reservable": false,
+      "campgrounds": 0
     },
     "grand-staircase-escalante-national-monument": {
       "url": "https://www.recreation.gov/gateways/3120",
@@ -2931,6 +2916,13 @@
       "id": "3120",
       "reservable": false,
       "campgrounds": 0
+    },
+    "grand-teton-national-park": {
+      "url": "https://www.recreation.gov/gateways/13525",
+      "name": "Grand Teton National Park",
+      "id": "13525",
+      "reservable": true,
+      "campgrounds": 9
     },
     "grant-kohrs-ranch-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2736",
@@ -2960,19 +2952,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "grays-lake-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1404",
-      "name": "Grays Lake National Wildlife Refuge",
-      "id": "1404",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "great-basin-national-park": {
       "url": "https://www.recreation.gov/gateways/2732",
       "name": "Great Basin National Park",
       "id": "2732",
       "reservable": true,
       "campgrounds": 5
+    },
+    "grays-lake-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1404",
+      "name": "Grays Lake National Wildlife Refuge",
+      "id": "1404",
+      "reservable": false,
+      "campgrounds": 0
     },
     "great-bay-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1405",
@@ -3079,13 +3071,6 @@
       "reservable": true,
       "campgrounds": 3
     },
-    "guadalupe-nipomo-dunes-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/2163",
-      "name": "Guadalupe-Nipomo Dunes National Wildlife Refuge",
-      "id": "2163",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "guam-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1411",
       "name": "Guam National Wildlife Refuge",
@@ -3093,10 +3078,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "guilford-courthouse-national-military-park": {
-      "url": "https://www.recreation.gov/gateways/2742",
-      "name": "Guilford Courthouse National Military Park",
-      "id": "2742",
+    "guadalupe-nipomo-dunes-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/2163",
+      "name": "Guadalupe-Nipomo Dunes National Wildlife Refuge",
+      "id": "2163",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3106,6 +3091,13 @@
       "id": "2743",
       "reservable": true,
       "campgrounds": 2
+    },
+    "guilford-courthouse-national-military-park": {
+      "url": "https://www.recreation.gov/gateways/2742",
+      "name": "Guilford Courthouse National Military Park",
+      "id": "2742",
+      "reservable": false,
+      "campgrounds": 0
     },
     "gunnison-gorge-national-conservation-area": {
       "url": "https://www.recreation.gov/gateways/1694",
@@ -3157,6 +3149,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "hamilton-grange-national-memorial": {
+      "url": "https://www.recreation.gov/gateways/13939",
+      "name": "Hamilton Grange National Memorial",
+      "id": "13939",
+      "reservable": true,
+      "campgrounds": 0
+    },
     "hampton-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/13940",
       "name": "Hampton National Historic Site",
@@ -3171,24 +3170,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "hamilton-grange-national-memorial": {
-      "url": "https://www.recreation.gov/gateways/13939",
-      "name": "Hamilton Grange National Memorial",
-      "id": "13939",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "handy-brake-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1418",
       "name": "Handy Brake National Wildlife Refuge",
       "id": "1418",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "harmony-hall": {
-      "url": "https://www.recreation.gov/gateways/13941",
-      "name": "Harmony Hall",
-      "id": "13941",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3197,6 +3182,13 @@
       "name": "Harpers Ferry National Historical Park",
       "id": "2747",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "harmony-hall": {
+      "url": "https://www.recreation.gov/gateways/13941",
+      "name": "Harmony Hall",
+      "id": "13941",
+      "reservable": false,
       "campgrounds": 0
     },
     "harriet-tubman-national-historical-park": {
@@ -3369,27 +3361,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "horseshoe-bend-national-military-park": {
-      "url": "https://www.recreation.gov/gateways/2755",
-      "name": "Horseshoe Bend National Military Park",
-      "id": "2755",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "hot-springs-national-park": {
-      "url": "https://www.recreation.gov/gateways/2760",
-      "name": "Hot Springs National Park",
-      "id": "2760",
-      "reservable": true,
-      "campgrounds": 1
-    },
-    "hovenweep-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2761",
-      "name": "Hovenweep National Monument",
-      "id": "2761",
-      "reservable": true,
-      "campgrounds": 1
-    },
     "homochitto-national-forest": {
       "url": "https://www.recreation.gov/gateways/1044",
       "name": "National Forests in Mississippi",
@@ -3398,10 +3369,38 @@
       "campgrounds": 10,
       "shared": true
     },
+    "hot-springs-national-park": {
+      "url": "https://www.recreation.gov/gateways/2760",
+      "name": "Hot Springs National Park",
+      "id": "2760",
+      "reservable": true,
+      "campgrounds": 1
+    },
+    "horseshoe-bend-national-military-park": {
+      "url": "https://www.recreation.gov/gateways/2755",
+      "name": "Horseshoe Bend National Military Park",
+      "id": "2755",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "hovenweep-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2761",
+      "name": "Hovenweep National Monument",
+      "id": "2761",
+      "reservable": true,
+      "campgrounds": 1
+    },
     "hubbell-trading-post-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/13947",
       "name": "Hubbell Trading Post National Historic Site",
       "id": "13947",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "humboldt-bay-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1430",
+      "name": "Humboldt Bay National Wildlife Refuge",
+      "id": "1430",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3412,13 +3411,6 @@
       "reservable": true,
       "campgrounds": 39,
       "shared": true
-    },
-    "humboldt-bay-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1430",
-      "name": "Humboldt Bay National Wildlife Refuge",
-      "id": "1430",
-      "reservable": false,
-      "campgrounds": 0
     },
     "huron-national-forest": {
       "url": "https://www.recreation.gov/gateways/1082",
@@ -3526,13 +3518,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "j-clark-salyer-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1440",
-      "name": "J. Clark Salyer National Wildlife Refuge",
-      "id": "1440",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "james-a-garfield-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/13949",
       "name": "James A Garfield National Historic Site",
@@ -3540,10 +3525,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "james-campbell-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1443",
-      "name": "James Campbell National Wildlife Refuge",
-      "id": "1443",
+    "j-clark-salyer-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1440",
+      "name": "J. Clark Salyer National Wildlife Refuge",
+      "id": "1440",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3554,17 +3539,17 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "james-campbell-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1443",
+      "name": "James Campbell National Wildlife Refuge",
+      "id": "1443",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "jarvis-island-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4008",
       "name": "Jarvis Island National Wildlife Refuge",
       "id": "4008",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "jean-lafitte-national-historical-park-and-preserve": {
-      "url": "https://www.recreation.gov/gateways/13950",
-      "name": "Jean Lafitte National Historical Park and Preserve",
-      "id": "13950",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3575,6 +3560,13 @@
       "reservable": true,
       "campgrounds": 48,
       "shared": true
+    },
+    "jean-lafitte-national-historical-park-and-preserve": {
+      "url": "https://www.recreation.gov/gateways/13950",
+      "name": "Jean Lafitte National Historical Park and Preserve",
+      "id": "13950",
+      "reservable": false,
+      "campgrounds": 0
     },
     "jewel-cave-national-monument": {
       "url": "https://www.recreation.gov/gateways/2772",
@@ -3702,17 +3694,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "kanuti-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1448",
-      "name": "Kanuti National Wildlife Refuge",
-      "id": "1448",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "karl-e-mundt-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3950",
       "name": "Karl E. Mundt National Wildlife Refuge",
       "id": "3950",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "kanuti-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1448",
+      "name": "Kanuti National Wildlife Refuge",
+      "id": "1448",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3737,19 +3729,19 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "kellys-slough-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1450",
-      "name": "Kellys Slough National Wildlife Refuge",
-      "id": "1450",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "kenai-fjords-national-park": {
       "url": "https://www.recreation.gov/gateways/2787",
       "name": "Kenai Fjords National Park",
       "id": "2787",
       "reservable": true,
       "campgrounds": 1
+    },
+    "kellys-slough-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1450",
+      "name": "Kellys Slough National Wildlife Refuge",
+      "id": "1450",
+      "reservable": false,
+      "campgrounds": 0
     },
     "kenai-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1451",
@@ -3807,17 +3799,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "kings-mountain-national-military-park": {
-      "url": "https://www.recreation.gov/gateways/2791",
-      "name": "Kings Mountain National Military Park",
-      "id": "2791",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "kingman-reef-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4011",
       "name": "Kingman Reef National Wildlife Refuge",
       "id": "4011",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "kings-mountain-national-military-park": {
+      "url": "https://www.recreation.gov/gateways/2791",
+      "name": "Kings Mountain National Military Park",
+      "id": "2791",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3835,13 +3827,6 @@
       "reservable": true,
       "campgrounds": 12
     },
-    "klamath-marsh-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1457",
-      "name": "Klamath Marsh National Wildlife Refuge",
-      "id": "1457",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "klamath-national-forest": {
       "url": "https://www.recreation.gov/gateways/1065",
       "name": "Klamath National Forest",
@@ -3849,12 +3834,12 @@
       "reservable": true,
       "campgrounds": 8
     },
-    "klondike-gold-rush-national-historical-park": {
-      "url": "https://www.recreation.gov/gateways/2792",
-      "name": "Klondike Gold Rush National Historical Park",
-      "id": "2792",
-      "reservable": true,
-      "campgrounds": 1
+    "klamath-marsh-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1457",
+      "name": "Klamath Marsh National Wildlife Refuge",
+      "id": "1457",
+      "reservable": false,
+      "campgrounds": 0
     },
     "klondike-gold-rush-seattle-unit-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/2793",
@@ -3862,6 +3847,13 @@
       "id": "2793",
       "reservable": false,
       "campgrounds": 0
+    },
+    "klondike-gold-rush-national-historical-park": {
+      "url": "https://www.recreation.gov/gateways/2792",
+      "name": "Klondike Gold Rush National Historical Park",
+      "id": "2792",
+      "reservable": true,
+      "campgrounds": 1
     },
     "knife-river-indian-villages-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2794",
@@ -3884,13 +3876,6 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "kootenai-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1019",
-      "name": "Kootenai National Forest",
-      "id": "1019",
-      "reservable": true,
-      "campgrounds": 24
-    },
     "kofa-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1459",
       "name": "Kofa National Wildlife Refuge",
@@ -3898,24 +3883,17 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "kootenai-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1019",
+      "name": "Kootenai National Forest",
+      "id": "1019",
+      "reservable": true,
+      "campgrounds": 24
+    },
     "kootenai-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1460",
       "name": "Kootenai National Wildlife Refuge",
       "id": "1460",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "koyukuk-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1461",
-      "name": "Koyukuk National Wildlife Refuge",
-      "id": "1461",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "lacreek-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1464",
-      "name": "Lacreek National Wildlife Refuge",
-      "id": "1464",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3926,6 +3904,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "koyukuk-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1461",
+      "name": "Koyukuk National Wildlife Refuge",
+      "id": "1461",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "laguna-atascosa-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1466",
       "name": "Laguna Atascosa National Wildlife Refuge",
@@ -3933,17 +3918,17 @@
       "reservable": true,
       "campgrounds": 0
     },
+    "lacreek-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1464",
+      "name": "Lacreek National Wildlife Refuge",
+      "id": "1464",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "laguna-cartagena-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1467",
       "name": "Laguna Cartagena National Wildlife Refuge",
       "id": "1467",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "lake-andes-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1469",
-      "name": "Lake Andes National Wildlife Refuge",
-      "id": "1469",
       "reservable": false,
       "campgrounds": 0
     },
@@ -3961,6 +3946,13 @@
       "reservable": true,
       "campgrounds": 2
     },
+    "lake-andes-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1469",
+      "name": "Lake Andes National Wildlife Refuge",
+      "id": "1469",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "lake-ilo-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1472",
       "name": "Lake Ilo National Wildlife Refuge",
@@ -3975,19 +3967,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "lake-mead-national-recreation-area": {
-      "url": "https://www.recreation.gov/gateways/14519",
-      "name": "Lake Mead National Recreation Area",
-      "id": "14519",
-      "reservable": true,
-      "campgrounds": 6
-    },
     "lake-mason-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1474",
       "name": "Lake Mason National Wildlife Refuge",
       "id": "1474",
       "reservable": false,
       "campgrounds": 0
+    },
+    "lake-mead-national-recreation-area": {
+      "url": "https://www.recreation.gov/gateways/14519",
+      "name": "Lake Mead National Recreation Area",
+      "id": "14519",
+      "reservable": true,
+      "campgrounds": 6
     },
     "lake-meredith-national-recreation-area": {
       "url": "https://www.recreation.gov/gateways/2801",
@@ -4095,24 +4087,10 @@
       "campgrounds": 29,
       "shared": true
     },
-    "lewis-and-clark-national-historical-park": {
-      "url": "https://www.recreation.gov/gateways/12726",
-      "name": "Lewis and Clark National Historical Park",
-      "id": "12726",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "lewis-and-clark-national-historic-trail": {
       "url": "https://www.recreation.gov/gateways/2804",
       "name": "Lewis & Clark National Historic Trail",
       "id": "2804",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "lincoln-boyhood-national-memorial": {
-      "url": "https://www.recreation.gov/gateways/13958",
-      "name": "Lincoln Boyhood National Memorial",
-      "id": "13958",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4123,10 +4101,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "lincoln-home-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/13959",
-      "name": "Lincoln Home National Historic Site",
-      "id": "13959",
+    "lewis-and-clark-national-historical-park": {
+      "url": "https://www.recreation.gov/gateways/12726",
+      "name": "Lewis and Clark National Historical Park",
+      "id": "12726",
+      "reservable": true,
+      "campgrounds": 0
+    },
+    "lincoln-boyhood-national-memorial": {
+      "url": "https://www.recreation.gov/gateways/13958",
+      "name": "Lincoln Boyhood National Memorial",
+      "id": "13958",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4137,6 +4122,13 @@
       "reservable": true,
       "campgrounds": 12
     },
+    "lincoln-home-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/13959",
+      "name": "Lincoln Home National Historic Site",
+      "id": "13959",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "little-bighorn-battlefield-national-monument": {
       "url": "https://www.recreation.gov/gateways/2805",
       "name": "Little Bighorn Battlefield National Monument",
@@ -4144,17 +4136,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "little-pend-oreille-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1486",
-      "name": "Little Pend Oreille National Wildlife Refuge",
-      "id": "1486",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "little-river-canyon-national-preserve": {
       "url": "https://www.recreation.gov/gateways/2809",
       "name": "Little River Canyon National Preserve",
       "id": "2809",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "little-pend-oreille-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1486",
+      "name": "Little Pend Oreille National Wildlife Refuge",
+      "id": "1486",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4235,17 +4227,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "lower-east-side-tenement-museum-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/13963",
-      "name": "Lower East Side Tenement Museum National Historic Site",
-      "id": "13963",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "lower-delaware-national-wild-and-scenic-river": {
       "url": "https://www.recreation.gov/gateways/12727",
       "name": "Lower Delaware National Wild and Scenic River",
       "id": "12727",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "lower-east-side-tenement-museum-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/13963",
+      "name": "Lower East Side Tenement Museum National Historic Site",
+      "id": "13963",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4263,13 +4255,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "lower-suwannee-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1494",
-      "name": "Lower Suwannee National Wildlife Refuge",
-      "id": "1494",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "lower-rio-grande-valley-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3952",
       "name": "Lower Rio Grande Valley National Wildlife Refuge",
@@ -4284,6 +4269,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "lower-suwannee-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1494",
+      "name": "Lower Suwannee National Wildlife Refuge",
+      "id": "1494",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "mackay-island-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1495",
       "name": "Mackay Island National Wildlife Refuge",
@@ -4291,10 +4283,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "maine-acadian-culture": {
-      "url": "https://www.recreation.gov/gateways/2815",
-      "name": "Maine Acadian Culture",
-      "id": "2815",
+    "maggie-l-walker-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2823",
+      "name": "Maggie L Walker National Historic Site",
+      "id": "2823",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4305,10 +4297,10 @@
       "reservable": true,
       "campgrounds": 27
     },
-    "maggie-l-walker-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2823",
-      "name": "Maggie L Walker National Historic Site",
-      "id": "2823",
+    "maine-acadian-culture": {
+      "url": "https://www.recreation.gov/gateways/2815",
+      "name": "Maine Acadian Culture",
+      "id": "2815",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4318,6 +4310,13 @@
       "id": "1263",
       "reservable": false,
       "campgrounds": 0
+    },
+    "mammoth-cave-national-park": {
+      "url": "https://www.recreation.gov/gateways/2818",
+      "name": "Mammoth Cave National Park",
+      "id": "2818",
+      "reservable": true,
+      "campgrounds": 5
     },
     "manassas-national-battlefield-park": {
       "url": "https://www.recreation.gov/gateways/2820",
@@ -4333,33 +4332,12 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "mammoth-cave-national-park": {
-      "url": "https://www.recreation.gov/gateways/2818",
-      "name": "Mammoth Cave National Park",
-      "id": "2818",
-      "reservable": true,
-      "campgrounds": 5
-    },
-    "manzanar-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2821",
-      "name": "Manzanar National Historic Site",
-      "id": "2821",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "manti-la-sal-national-forest": {
       "url": "https://www.recreation.gov/gateways/1033",
       "name": "Manti-La Sal National Forest",
       "id": "1033",
       "reservable": true,
       "campgrounds": 37
-    },
-    "manhattan-project-national-historical-park": {
-      "url": "https://www.recreation.gov/gateways/14518",
-      "name": "Manhattan Project National Historical Park",
-      "id": "14518",
-      "reservable": false,
-      "campgrounds": 0
     },
     "manistee-national-forest": {
       "url": "https://www.recreation.gov/gateways/1082",
@@ -4368,6 +4346,20 @@
       "reservable": true,
       "campgrounds": 25,
       "shared": true
+    },
+    "manzanar-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2821",
+      "name": "Manzanar National Historic Site",
+      "id": "2821",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "manhattan-project-national-historical-park": {
+      "url": "https://www.recreation.gov/gateways/14518",
+      "name": "Manhattan Project National Historical Park",
+      "id": "14518",
+      "reservable": false,
+      "campgrounds": 0
     },
     "marais-des-cygnes-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4058",
@@ -4383,13 +4375,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "mark-twain-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1086",
-      "name": "Mark Twain National Forest",
-      "id": "1086",
-      "reservable": true,
-      "campgrounds": 14
-    },
     "marin-islands-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3939",
       "name": "Marin Islands National Wildlife Refuge",
@@ -4403,6 +4388,13 @@
       "id": "2817",
       "reservable": true,
       "campgrounds": 0
+    },
+    "mark-twain-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1086",
+      "name": "Mark Twain National Forest",
+      "id": "1086",
+      "reservable": true,
+      "campgrounds": 14
     },
     "martin-luther-king-jr-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/13964",
@@ -4516,11 +4508,11 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "mesa-verde-national-park": {
-      "url": "https://www.recreation.gov/gateways/2824",
-      "name": "Mesa Verde National Park",
-      "id": "2824",
-      "reservable": true,
+    "meredosia-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1512",
+      "name": "Meredosia National Wildlife Refuge",
+      "id": "1512",
+      "reservable": false,
       "campgrounds": 0
     },
     "merritt-island-national-wildlife-refuge": {
@@ -4530,10 +4522,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "meredosia-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1512",
-      "name": "Meredosia National Wildlife Refuge",
-      "id": "1512",
+    "mesa-verde-national-park": {
+      "url": "https://www.recreation.gov/gateways/2824",
+      "name": "Mesa Verde National Park",
+      "id": "2824",
+      "reservable": true,
+      "campgrounds": 0
+    },
+    "middle-mississippi-river-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/4055",
+      "name": "Middle Mississippi River National Wildlife Refuge",
+      "id": "4055",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4551,10 +4550,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "mill-springs-battlefield-national-monument": {
-      "url": "https://www.recreation.gov/gateways/10085239",
-      "name": "Mill Springs Battlefield National Monument",
-      "id": "10085239",
+    "mille-lacs-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/4019",
+      "name": "Mille Lacs National Wildlife Refuge",
+      "id": "4019",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4565,17 +4564,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "middle-mississippi-river-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/4055",
-      "name": "Middle Mississippi River National Wildlife Refuge",
-      "id": "4055",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "minidoka-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/13967",
-      "name": "Minidoka National Historic Site",
-      "id": "13967",
+    "mill-springs-battlefield-national-monument": {
+      "url": "https://www.recreation.gov/gateways/10085239",
+      "name": "Mill Springs Battlefield National Monument",
+      "id": "10085239",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4586,6 +4578,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "minidoka-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/13967",
+      "name": "Minidoka National Historic Site",
+      "id": "13967",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "minnesota-valley-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1517",
       "name": "Minnesota Valley National Wildlife Refuge",
@@ -4593,24 +4592,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "mille-lacs-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/4019",
-      "name": "Mille Lacs National Wildlife Refuge",
-      "id": "4019",
-      "reservable": false,
+    "minuteman-missile-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2826",
+      "name": "Minuteman Missile National Historic Site",
+      "id": "2826",
+      "reservable": true,
       "campgrounds": 0
     },
     "minute-man-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/2825",
       "name": "Minute Man National Historical Park",
       "id": "2825",
-      "reservable": true,
-      "campgrounds": 0
-    },
-    "minuteman-missile-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2826",
-      "name": "Minuteman Missile National Historic Site",
-      "id": "2826",
       "reservable": true,
       "campgrounds": 0
     },
@@ -4663,13 +4655,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "mojave-trails-national-monument": {
-      "url": "https://www.recreation.gov/gateways/16203",
-      "name": "Mojave Trails National Monument",
-      "id": "16203",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "mojave-national-preserve": {
       "url": "https://www.recreation.gov/gateways/2831",
       "name": "Mojave National Preserve",
@@ -4677,10 +4662,24 @@
       "reservable": true,
       "campgrounds": 3
     },
+    "mojave-trails-national-monument": {
+      "url": "https://www.recreation.gov/gateways/16203",
+      "name": "Mojave Trails National Monument",
+      "id": "16203",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "monocacy-national-battlefield": {
       "url": "https://www.recreation.gov/gateways/2832",
       "name": "Monocacy National Battlefield",
       "id": "2832",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "monomoy-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1522",
+      "name": "Monomoy National Wildlife Refuge",
+      "id": "1522",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4691,10 +4690,10 @@
       "reservable": true,
       "campgrounds": 23
     },
-    "monomoy-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1522",
-      "name": "Monomoy National Wildlife Refuge",
-      "id": "1522",
+    "monte-vista-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1523",
+      "name": "Monte Vista National Wildlife Refuge",
+      "id": "1523",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4703,13 +4702,6 @@
       "name": "Montezuma Castle National Monument",
       "id": "2829",
       "reservable": true,
-      "campgrounds": 0
-    },
-    "monte-vista-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1523",
-      "name": "Monte Vista National Wildlife Refuge",
-      "id": "1523",
-      "reservable": false,
       "campgrounds": 0
     },
     "montezuma-national-wildlife-refuge": {
@@ -4733,17 +4725,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "morley-nelson-snake-river-birds-of-prey-national-conservation-area": {
-      "url": "https://www.recreation.gov/gateways/1757",
-      "name": "Morley Nelson Snake River Birds of Prey National Conservation Area",
-      "id": "1757",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "morgan-brake-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1526",
       "name": "Morgan Brake National Wildlife Refuge",
       "id": "1526",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "morley-nelson-snake-river-birds-of-prey-national-conservation-area": {
+      "url": "https://www.recreation.gov/gateways/1757",
+      "name": "Morley Nelson Snake River Birds of Prey National Conservation Area",
+      "id": "1757",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4804,17 +4796,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "muscatatuck-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1529",
-      "name": "Muscatatuck National Wildlife Refuge",
-      "id": "1529",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "muleshoe-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1528",
       "name": "Muleshoe National Wildlife Refuge",
       "id": "1528",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "muscatatuck-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1529",
+      "name": "Muscatatuck National Wildlife Refuge",
+      "id": "1529",
       "reservable": false,
       "campgrounds": 0
     },
@@ -4867,18 +4859,18 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "national-key-deer-refuge": {
-      "url": "https://www.recreation.gov/gateways/1533",
-      "name": "National Key Deer Refuge",
-      "id": "1533",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "national-mall-and-memorial-parks": {
       "url": "https://www.recreation.gov/gateways/2870",
       "name": "National Mall and Memorial Parks",
       "id": "2870",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "national-key-deer-refuge": {
+      "url": "https://www.recreation.gov/gateways/1533",
+      "name": "National Key Deer Refuge",
+      "id": "1533",
+      "reservable": false,
       "campgrounds": 0
     },
     "national-park-of-american-samoa": {
@@ -4944,13 +4936,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "new-philadelphia-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/10249919",
-      "name": "New Philadelphia National Historic Site",
-      "id": "10249919",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "new-river-gorge-national-park-and-preserve": {
       "url": "https://www.recreation.gov/gateways/2840",
       "name": "New River Gorge National Park & Preserve",
@@ -4958,12 +4943,27 @@
       "reservable": true,
       "campgrounds": 5
     },
+    "new-philadelphia-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/10249919",
+      "name": "New Philadelphia National Historic Site",
+      "id": "10249919",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "nez-perce-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/2839",
       "name": "Nez Perce National Historical Park",
       "id": "2839",
       "reservable": false,
       "campgrounds": 0
+    },
+    "nebraska-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1056",
+      "name": "Nebraska National Forests and Grasslands",
+      "id": "1056",
+      "reservable": true,
+      "campgrounds": 5,
+      "shared": true
     },
     "nicodemus-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2841",
@@ -5035,13 +5035,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "ninepipe-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/RA41005",
-      "name": "Ninepipe National Wildlife Refuge",
-      "id": "RA41005",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "oahu-forest-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4013",
       "name": "Oahu Forest National Wildlife Refuge",
@@ -5055,6 +5048,13 @@
       "id": "2877",
       "reservable": true,
       "campgrounds": 1
+    },
+    "ninepipe-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/RA41005",
+      "name": "Ninepipe National Wildlife Refuge",
+      "id": "RA41005",
+      "reservable": false,
+      "campgrounds": 0
     },
     "ocala-national-forest": {
       "url": "https://www.recreation.gov/gateways/1039",
@@ -5137,13 +5137,6 @@
       "reservable": true,
       "campgrounds": 7
     },
-    "oregon-caves-national-monument-and-preserve": {
-      "url": "https://www.recreation.gov/gateways/2883",
-      "name": "Oregon Caves National Monument & Preserve",
-      "id": "2883",
-      "reservable": true,
-      "campgrounds": 1
-    },
     "optima-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1545",
       "name": "Optima National Wildlife Refuge",
@@ -5151,17 +5144,24 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "oregon-islands-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1546",
-      "name": "Oregon Islands National Wildlife Refuge",
-      "id": "1546",
-      "reservable": false,
-      "campgrounds": 0
+    "oregon-caves-national-monument-and-preserve": {
+      "url": "https://www.recreation.gov/gateways/2883",
+      "name": "Oregon Caves National Monument & Preserve",
+      "id": "2883",
+      "reservable": true,
+      "campgrounds": 1
     },
     "oregon-national-historic-trail": {
       "url": "https://www.recreation.gov/gateways/1719",
       "name": "Oregon National Historic Trail",
       "id": "1719",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "oregon-islands-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1546",
+      "name": "Oregon Islands National Wildlife Refuge",
+      "id": "1546",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5207,17 +5207,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "overflow-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1549",
-      "name": "Overflow National Wildlife Refuge",
-      "id": "1549",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "overmountain-victory-national-historic-trail": {
       "url": "https://www.recreation.gov/gateways/2848",
       "name": "Overmountain Victory National Historic Trail",
       "id": "2848",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "overflow-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1549",
+      "name": "Overflow National Wildlife Refuge",
+      "id": "1549",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5235,13 +5235,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "ozark-national-scenic-riverways": {
-      "url": "https://www.recreation.gov/gateways/2850",
-      "name": "Ozark National Scenic Riverways",
-      "id": "2850",
-      "reservable": true,
-      "campgrounds": 20
-    },
     "osceola-national-forest": {
       "url": "https://www.recreation.gov/gateways/1039",
       "name": "National Forests in Florida",
@@ -5249,6 +5242,13 @@
       "reservable": true,
       "campgrounds": 25,
       "shared": true
+    },
+    "ozark-national-scenic-riverways": {
+      "url": "https://www.recreation.gov/gateways/2850",
+      "name": "Ozark National Scenic Riverways",
+      "id": "2850",
+      "reservable": true,
+      "campgrounds": 20
     },
     "padre-island-national-seashore": {
       "url": "https://www.recreation.gov/gateways/2853",
@@ -5299,13 +5299,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "patuxent-research-refuge": {
-      "url": "https://www.recreation.gov/gateways/1560",
-      "name": "Patuxent Research Refuge",
-      "id": "1560",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "payette-national-forest": {
       "url": "https://www.recreation.gov/gateways/1025",
       "name": "Payette National Forest",
@@ -5313,10 +5306,10 @@
       "reservable": true,
       "campgrounds": 28
     },
-    "pea-island-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1561",
-      "name": "Pea Island National Wildlife Refuge",
-      "id": "1561",
+    "patuxent-research-refuge": {
+      "url": "https://www.recreation.gov/gateways/1560",
+      "name": "Patuxent Research Refuge",
+      "id": "1560",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5324,6 +5317,13 @@
       "url": "https://www.recreation.gov/gateways/2886",
       "name": "Pea Ridge National Military Park",
       "id": "2886",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "pea-island-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1561",
+      "name": "Pea Island National Wildlife Refuge",
+      "id": "1561",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5383,13 +5383,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "petroglyph-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2888",
-      "name": "Petroglyph National Monument",
-      "id": "2888",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "pablo-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/RA41006",
       "name": "Pablo National Wildlife Refuge",
@@ -5404,6 +5397,13 @@
       "reservable": true,
       "campgrounds": 4
     },
+    "petroglyph-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2888",
+      "name": "Petroglyph National Monument",
+      "id": "2888",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "piedmont-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1565",
       "name": "Piedmont National Wildlife Refuge",
@@ -5417,14 +5417,6 @@
       "id": "2166",
       "reservable": false,
       "campgrounds": 0
-    },
-    "pawnee-national-grassland": {
-      "url": "https://www.recreation.gov/gateways/1051",
-      "name": "Arapaho & Roosevelt National Forests Pawnee NG",
-      "id": "1051",
-      "reservable": true,
-      "campgrounds": 53,
-      "shared": true
     },
     "pike-national-forest": {
       "url": "https://www.recreation.gov/gateways/1053",
@@ -5441,12 +5433,13 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "pinellas-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/3949",
-      "name": "Pinellas National Wildlife Refuge",
-      "id": "3949",
-      "reservable": false,
-      "campgrounds": 0
+    "pawnee-national-grassland": {
+      "url": "https://www.recreation.gov/gateways/1051",
+      "name": "Arapaho & Roosevelt National Forests Pawnee NG",
+      "id": "1051",
+      "reservable": true,
+      "campgrounds": 53,
+      "shared": true
     },
     "pinnacles-national-park": {
       "url": "https://www.recreation.gov/gateways/2893",
@@ -5455,6 +5448,13 @@
       "reservable": true,
       "campgrounds": 1
     },
+    "pinellas-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/3949",
+      "name": "Pinellas National Wildlife Refuge",
+      "id": "3949",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "pipe-spring-national-monument": {
       "url": "https://www.recreation.gov/gateways/2858",
       "name": "Pipe Spring National Monument",
@@ -5462,17 +5462,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "piscataway-park": {
-      "url": "https://www.recreation.gov/gateways/2857",
-      "name": "Piscataway Park",
-      "id": "2857",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "pipestone-national-monument": {
       "url": "https://www.recreation.gov/gateways/2894",
       "name": "Pipestone National Monument",
       "id": "2894",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "piscataway-park": {
+      "url": "https://www.recreation.gov/gateways/2857",
+      "name": "Piscataway Park",
+      "id": "2857",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5553,24 +5553,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "prescott-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1095",
-      "name": "Prescott National Forest",
-      "id": "1095",
-      "reservable": true,
-      "campgrounds": 16
-    },
     "prehistoric-trackways-national-monument": {
       "url": "https://www.recreation.gov/gateways/14576",
       "name": "Prehistoric Trackways  National Monument",
       "id": "14576",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "president-william-jefferson-clinton-birthplace-home-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/13534",
-      "name": "President William Jefferson Clinton Birthplace Home National Historic Site",
-      "id": "13534",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5581,6 +5567,20 @@
       "reservable": true,
       "campgrounds": 38,
       "shared": true
+    },
+    "prescott-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1095",
+      "name": "Prescott National Forest",
+      "id": "1095",
+      "reservable": true,
+      "campgrounds": 16
+    },
+    "president-william-jefferson-clinton-birthplace-home-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/13534",
+      "name": "President William Jefferson Clinton Birthplace Home National Historic Site",
+      "id": "13534",
+      "reservable": false,
+      "campgrounds": 0
     },
     "presquile-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1572",
@@ -5708,18 +5708,18 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "richmond-national-battlefield-park": {
-      "url": "https://www.recreation.gov/gateways/2902",
-      "name": "Richmond National Battlefield Park",
-      "id": "2902",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "ridgefield-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1581",
       "name": "Ridgefield National Wildlife Refuge",
       "id": "1581",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "richmond-national-battlefield-park": {
+      "url": "https://www.recreation.gov/gateways/2902",
+      "name": "Richmond National Battlefield Park",
+      "id": "2902",
+      "reservable": false,
       "campgrounds": 0
     },
     "rio-grande-national-forest": {
@@ -5728,13 +5728,6 @@
       "id": "2018",
       "reservable": true,
       "campgrounds": 25
-    },
-    "rio-grande-wild-and-scenic-river": {
-      "url": "https://www.recreation.gov/gateways/2903",
-      "name": "Rio Grande Wild & Scenic River",
-      "id": "2903",
-      "reservable": false,
-      "campgrounds": 0
     },
     "river-raisin-national-battlefield-park": {
       "url": "https://www.recreation.gov/gateways/13535",
@@ -5785,6 +5778,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "roosevelt-campobello-international-park": {
+      "url": "https://www.recreation.gov/gateways/2904",
+      "name": "Roosevelt Campobello International Park",
+      "id": "2904",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "rogue-river-national-forest": {
       "url": "https://www.recreation.gov/gateways/1108",
       "name": "Rogue River-Siskiyou National Forest",
@@ -5792,13 +5792,6 @@
       "reservable": true,
       "campgrounds": 49,
       "shared": true
-    },
-    "roosevelt-campobello-international-park": {
-      "url": "https://www.recreation.gov/gateways/2904",
-      "name": "Roosevelt Campobello International Park",
-      "id": "2904",
-      "reservable": false,
-      "campgrounds": 0
     },
     "rosie-the-riveter-wwii-home-front-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/2908",
@@ -5828,13 +5821,12 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "roosevelt-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1051",
-      "name": "Arapaho & Roosevelt National Forests Pawnee NG",
-      "id": "1051",
-      "reservable": true,
-      "campgrounds": 53,
-      "shared": true
+    "rocky-flats-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/RA41002",
+      "name": "Rocky Flats National Wildlife Refuge",
+      "id": "RA41002",
+      "reservable": false,
+      "campgrounds": 0
     },
     "sabine-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1586",
@@ -5885,10 +5877,10 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "rocky-flats-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/RA41002",
-      "name": "Rocky Flats National Wildlife Refuge",
-      "id": "RA41002",
+    "saint-croix-island-international-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2913",
+      "name": "Saint Croix Island International Historic Site",
+      "id": "2913",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5896,13 +5888,6 @@
       "url": "https://www.recreation.gov/gateways/2912",
       "name": "Saint Croix National Scenic Riverway",
       "id": "2912",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "saint-croix-island-international-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2913",
-      "name": "Saint Croix Island International Historic Site",
-      "id": "2913",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5927,6 +5912,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "salinas-pueblo-missions-national-monument": {
+      "url": "https://www.recreation.gov/gateways/2926",
+      "name": "Salinas Pueblo Missions National Monument",
+      "id": "2926",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "salinas-river-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1590",
       "name": "Salinas River National Wildlife Refuge",
@@ -5946,13 +5938,6 @@
       "url": "https://www.recreation.gov/gateways/1591",
       "name": "Salt Plains National Wildlife Refuge",
       "id": "1591",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "salinas-pueblo-missions-national-monument": {
-      "url": "https://www.recreation.gov/gateways/2926",
-      "name": "Salinas Pueblo Missions National Monument",
-      "id": "2926",
       "reservable": false,
       "campgrounds": 0
     },
@@ -5984,13 +5969,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "san-bernardino-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1071",
-      "name": "San Bernardino National Forest",
-      "id": "1071",
-      "reservable": true,
-      "campgrounds": 39
-    },
     "san-bernardino-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1594",
       "name": "San Bernardino National Wildlife Refuge",
@@ -6005,19 +5983,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "san-diego-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1632",
-      "name": "San Diego National Wildlife Refuge",
-      "id": "1632",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "san-francisco-maritime-national-historical-park": {
       "url": "https://www.recreation.gov/gateways/2915",
       "name": "San Francisco Maritime National Historical Park",
       "id": "2915",
       "reservable": true,
       "campgrounds": 1
+    },
+    "san-diego-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1632",
+      "name": "San Diego National Wildlife Refuge",
+      "id": "1632",
+      "reservable": false,
+      "campgrounds": 0
     },
     "san-isabel-national-forest": {
       "url": "https://www.recreation.gov/gateways/1053",
@@ -6041,19 +6019,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "san-juan-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1054",
-      "name": "San Juan National Forest",
-      "id": "1054",
-      "reservable": true,
-      "campgrounds": 37
-    },
     "san-juan-islands-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/2168",
       "name": "San Juan Islands National Wildlife Refuge",
       "id": "2168",
       "reservable": false,
       "campgrounds": 0
+    },
+    "san-juan-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1054",
+      "name": "San Juan National Forest",
+      "id": "1054",
+      "reservable": true,
+      "campgrounds": 37
     },
     "san-juan-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2921",
@@ -6097,18 +6075,18 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "sand-to-snow-national-monument": {
-      "url": "https://www.recreation.gov/gateways/15173",
-      "name": "Sand to Snow National Monument",
-      "id": "15173",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "santa-ana-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1601",
       "name": "Santa Ana National Wildlife Refuge",
       "id": "1601",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "sand-to-snow-national-monument": {
+      "url": "https://www.recreation.gov/gateways/15173",
+      "name": "Sand to Snow National Monument",
+      "id": "15173",
+      "reservable": false,
       "campgrounds": 0
     },
     "santa-fe-national-forest": {
@@ -6167,19 +6145,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "savannah-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1603",
-      "name": "Savannah National Wildlife Refuge",
-      "id": "1603",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "sawtooth-national-forest": {
       "url": "https://www.recreation.gov/gateways/1027",
       "name": "Sawtooth National Forest",
       "id": "1027",
       "reservable": true,
       "campgrounds": 48
+    },
+    "savannah-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1603",
+      "name": "Savannah National Wildlife Refuge",
+      "id": "1603",
+      "reservable": true,
+      "campgrounds": 0
     },
     "scotts-bluff-national-monument": {
       "url": "https://www.recreation.gov/gateways/2929",
@@ -6216,17 +6194,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "selma-to-montgomery-national-historic-trail": {
-      "url": "https://www.recreation.gov/gateways/2932",
-      "name": "Selma To Montgomery National Historic Trail",
-      "id": "2932",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "seney-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1608",
       "name": "Seney National Wildlife Refuge",
       "id": "1608",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "selma-to-montgomery-national-historic-trail": {
+      "url": "https://www.recreation.gov/gateways/2932",
+      "name": "Selma To Montgomery National Historic Trail",
+      "id": "2932",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6423,17 +6401,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "springfield-1908-race-riot-national-monument": {
-      "url": "https://www.recreation.gov/gateways/10329963",
-      "name": "Springfield 1908 Race Riot National Monument",
-      "id": "10329963",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "springfield-armory-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2938",
       "name": "Springfield Armory National Historic Site",
       "id": "2938",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "springfield-1908-race-riot-national-monument": {
+      "url": "https://www.recreation.gov/gateways/10329963",
+      "name": "Springfield 1908 Race Riot National Monument",
+      "id": "10329963",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6444,24 +6422,10 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "st-marks-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1619",
-      "name": "St. Marks National Wildlife Refuge",
-      "id": "1619",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "st-johns-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/3947",
       "name": "St. Johns National Wildlife Refuge",
       "id": "3947",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "st-vincent-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1620",
-      "name": "St. Vincent National Wildlife Refuge",
-      "id": "1620",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6471,6 +6435,27 @@
       "id": "1076",
       "reservable": true,
       "campgrounds": 21
+    },
+    "st-vincent-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1620",
+      "name": "St. Vincent National Wildlife Refuge",
+      "id": "1620",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "st-marks-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1619",
+      "name": "St. Marks National Wildlife Refuge",
+      "id": "1619",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "star-spangled-banner-national-historic-trail": {
+      "url": "https://www.recreation.gov/gateways/13536",
+      "name": "Star-Spangled Banner National Historic Trail",
+      "id": "13536",
+      "reservable": false,
+      "campgrounds": 0
     },
     "statue-of-liberty-national-monument": {
       "url": "https://www.recreation.gov/gateways/2941",
@@ -6486,13 +6471,6 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "star-spangled-banner-national-historic-trail": {
-      "url": "https://www.recreation.gov/gateways/13536",
-      "name": "Star-Spangled Banner National Historic Trail",
-      "id": "13536",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "steens-mountain-cooperative-management-and-protection-area": {
       "url": "https://www.recreation.gov/gateways/1830",
       "name": "Steens Mountain Cooperative Management & Protection Area",
@@ -6500,17 +6478,17 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "steigerwald-lake-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/4041",
-      "name": "Steigerwald Lake National Wildlife Refuge",
-      "id": "4041",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "steese-national-conservation-area": {
       "url": "https://www.recreation.gov/gateways/16605",
       "name": "Steese National Conservation Area",
       "id": "16605",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "steigerwald-lake-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/4041",
+      "name": "Steigerwald Lake National Wildlife Refuge",
+      "id": "4041",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6626,6 +6604,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "swan-river-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/RA41004",
+      "name": "Swan River National Wildlife Refuge",
+      "id": "RA41004",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "target-rock-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1636",
       "name": "Target Rock National Wildlife Refuge",
@@ -6641,17 +6626,17 @@
       "campgrounds": 53,
       "shared": true
     },
-    "ten-thousand-islands-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/3946",
-      "name": "Ten Thousand Islands National Wildlife Refuge",
-      "id": "3946",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "tennessee-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1637",
       "name": "Tennessee National Wildlife Refuge",
       "id": "1637",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "ten-thousand-islands-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/3946",
+      "name": "Ten Thousand Islands National Wildlife Refuge",
+      "id": "3946",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6669,12 +6654,13 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "tewaukon-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1640",
-      "name": "Tewaukon National Wildlife Refuge",
-      "id": "1640",
-      "reservable": false,
-      "campgrounds": 0
+    "talladega-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1699",
+      "name": "National Forests in Alabama",
+      "id": "1699",
+      "reservable": true,
+      "campgrounds": 4,
+      "shared": true
     },
     "teton-national-forest": {
       "url": "https://www.recreation.gov/gateways/1036",
@@ -6684,32 +6670,17 @@
       "campgrounds": 32,
       "shared": true
     },
-    "swan-river-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/RA41004",
-      "name": "Swan River National Wildlife Refuge",
-      "id": "RA41004",
+    "tewaukon-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1640",
+      "name": "Tewaukon National Wildlife Refuge",
+      "id": "1640",
       "reservable": false,
       "campgrounds": 0
-    },
-    "talladega-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1699",
-      "name": "National Forests in Alabama",
-      "id": "1699",
-      "reservable": true,
-      "campgrounds": 4,
-      "shared": true
     },
     "texas-point-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1642",
       "name": "Texas Point National Wildlife Refuge",
       "id": "1642",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "thaddeus-kosciuszko-national-memorial": {
-      "url": "https://www.recreation.gov/gateways/13979",
-      "name": "Thaddeus Kosciuszko National Memorial",
-      "id": "13979",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6720,11 +6691,25 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "thaddeus-kosciuszko-national-memorial": {
+      "url": "https://www.recreation.gov/gateways/13979",
+      "name": "Thaddeus Kosciuszko National Memorial",
+      "id": "13979",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "the-white-house-and-presidents-park": {
       "url": "https://www.recreation.gov/gateways/13975",
       "name": "The White House and President's Park",
       "id": "13975",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "theodore-roosevelt-birthplace-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/13981",
+      "name": "Theodore Roosevelt Birthplace National Historic Site",
+      "id": "13981",
+      "reservable": false,
       "campgrounds": 0
     },
     "theodore-roosevelt-island": {
@@ -6738,13 +6723,6 @@
       "url": "https://www.recreation.gov/gateways/13982",
       "name": "Theodore Roosevelt Inaugural National Historic Site",
       "id": "13982",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "theodore-roosevelt-birthplace-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/13981",
-      "name": "Theodore Roosevelt Birthplace National Historic Site",
-      "id": "13981",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6769,13 +6747,6 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "three-arch-rocks-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/2176",
-      "name": "Three Arch Rocks National Wildlife Refuge",
-      "id": "2176",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "tijuana-slough-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1643",
       "name": "Tijuana Slough National Wildlife Refuge",
@@ -6788,6 +6759,13 @@
       "name": "Timpanogos Cave National Monument",
       "id": "2951",
       "reservable": true,
+      "campgrounds": 0
+    },
+    "three-arch-rocks-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/2176",
+      "name": "Three Arch Rocks National Wildlife Refuge",
+      "id": "2176",
+      "reservable": false,
       "campgrounds": 0
     },
     "tishomingo-national-wildlife-refuge": {
@@ -6804,6 +6782,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "togiak-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1645",
+      "name": "Togiak National Wildlife Refuge",
+      "id": "1645",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "toiyabe-national-forest": {
       "url": "https://www.recreation.gov/gateways/1029",
       "name": "Humboldt-Toiyabe National Forest Headquarters",
@@ -6811,13 +6796,6 @@
       "reservable": true,
       "campgrounds": 39,
       "shared": true
-    },
-    "togiak-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1645",
-      "name": "Togiak National Wildlife Refuge",
-      "id": "1645",
-      "reservable": false,
-      "campgrounds": 0
     },
     "tongass-national-forest": {
       "url": "https://www.recreation.gov/gateways/2336",
@@ -6939,6 +6917,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "tuskegee-airmen-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2956",
+      "name": "Tuskegee Airmen National Historic Site",
+      "id": "2956",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "tuskegee-institute-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2957",
       "name": "Tuskegee Institute National Historic Site",
@@ -6946,12 +6931,13 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "tuskegee-airmen-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2956",
-      "name": "Tuskegee Airmen National Historic Site",
-      "id": "2956",
-      "reservable": false,
-      "campgrounds": 0
+    "tombigbee-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1044",
+      "name": "National Forests in Mississippi",
+      "id": "1044",
+      "reservable": true,
+      "campgrounds": 10,
+      "shared": true
     },
     "tuzigoot-national-monument": {
       "url": "https://www.recreation.gov/gateways/2960",
@@ -6960,17 +6946,17 @@
       "reservable": true,
       "campgrounds": 0
     },
-    "two-ponds-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/3266",
-      "name": "Two Ponds National Wildlife Refuge",
-      "id": "3266",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "two-rivers-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4056",
       "name": "Two Rivers National Wildlife Refuge",
       "id": "4056",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "two-ponds-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/3266",
+      "name": "Two Ponds National Wildlife Refuge",
+      "id": "3266",
       "reservable": false,
       "campgrounds": 0
     },
@@ -6996,19 +6982,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "ulysses-s-grant-national-historic-site": {
-      "url": "https://www.recreation.gov/gateways/2961",
-      "name": "Ulysses S Grant National Historic Site",
-      "id": "2961",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "umatilla-national-forest": {
       "url": "https://www.recreation.gov/gateways/1111",
       "name": "Umatilla National Forest",
       "id": "1111",
       "reservable": true,
       "campgrounds": 21
+    },
+    "ulysses-s-grant-national-historic-site": {
+      "url": "https://www.recreation.gov/gateways/2961",
+      "name": "Ulysses S Grant National Historic Site",
+      "id": "2961",
+      "reservable": false,
+      "campgrounds": 0
     },
     "umatilla-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1653",
@@ -7017,27 +7003,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "umbagog-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1478",
-      "name": "Umbagog National Wildlife Refuge",
-      "id": "1478",
-      "reservable": false,
-      "campgrounds": 0
-    },
-    "tombigbee-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1044",
-      "name": "National Forests in Mississippi",
-      "id": "1044",
-      "reservable": true,
-      "campgrounds": 10,
-      "shared": true
-    },
     "umpqua-national-forest": {
       "url": "https://www.recreation.gov/gateways/1112",
       "name": "Umpqua National Forest",
       "id": "1112",
       "reservable": true,
       "campgrounds": 43
+    },
+    "umbagog-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1478",
+      "name": "Umbagog National Wildlife Refuge",
+      "id": "1478",
+      "reservable": false,
+      "campgrounds": 0
     },
     "uncompahgre-national-forest": {
       "url": "https://www.recreation.gov/gateways/1052",
@@ -7061,17 +7039,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "upper-klamath-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1655",
-      "name": "Upper Klamath National Wildlife Refuge",
-      "id": "1655",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "upper-mississippi-river-national-wildlife-and-fish-refuge": {
       "url": "https://www.recreation.gov/gateways/1585",
       "name": "Upper Mississippi River National Wildlife and Fish Refuge",
       "id": "1585",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "upper-klamath-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1655",
+      "name": "Upper Klamath National Wildlife Refuge",
+      "id": "1655",
       "reservable": false,
       "campgrounds": 0
     },
@@ -7082,17 +7060,17 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "upper-souris-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/1658",
-      "name": "Upper Souris National Wildlife Refuge",
-      "id": "1658",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "upper-ouachita-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1657",
       "name": "Upper Ouachita National Wildlife Refuge",
       "id": "1657",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "upper-souris-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/1658",
+      "name": "Upper Souris National Wildlife Refuge",
+      "id": "1658",
       "reservable": false,
       "campgrounds": 0
     },
@@ -7124,18 +7102,18 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "vicksburg-national-military-park": {
-      "url": "https://www.recreation.gov/gateways/2966",
-      "name": "Vicksburg National Military Park",
-      "id": "2966",
-      "reservable": true,
-      "campgrounds": 0
-    },
     "vermilion-cliffs-national-monument": {
       "url": "https://www.recreation.gov/gateways/3111",
       "name": "Vermilion Cliffs National Monument",
       "id": "3111",
       "reservable": false,
+      "campgrounds": 0
+    },
+    "vicksburg-national-military-park": {
+      "url": "https://www.recreation.gov/gateways/2966",
+      "name": "Vicksburg National Military Park",
+      "id": "2966",
+      "reservable": true,
       "campgrounds": 0
     },
     "vietnam-veterans-memorial": {
@@ -7159,13 +7137,6 @@
       "reservable": true,
       "campgrounds": 1
     },
-    "voyageurs-national-park": {
-      "url": "https://www.recreation.gov/gateways/2970",
-      "name": "Voyageurs National Park",
-      "id": "2970",
-      "reservable": true,
-      "campgrounds": 1
-    },
     "tuskegee-national-forest": {
       "url": "https://www.recreation.gov/gateways/1699",
       "name": "National Forests in Alabama",
@@ -7173,6 +7144,13 @@
       "reservable": true,
       "campgrounds": 4,
       "shared": true
+    },
+    "voyageurs-national-park": {
+      "url": "https://www.recreation.gov/gateways/2970",
+      "name": "Voyageurs National Park",
+      "id": "2970",
+      "reservable": true,
+      "campgrounds": 1
     },
     "waccamaw-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/4005",
@@ -7187,14 +7165,6 @@
       "id": "14514",
       "reservable": false,
       "campgrounds": 0
-    },
-    "uwharrie-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1045",
-      "name": "National Forests in North Carolina",
-      "id": "1045",
-      "reservable": true,
-      "campgrounds": 38,
-      "shared": true
     },
     "wallkill-river-national-wildlife-refuge": {
       "url": "https://www.recreation.gov/gateways/1661",
@@ -7253,6 +7223,14 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "uwharrie-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1045",
+      "name": "National Forests in North Carolina",
+      "id": "1045",
+      "reservable": true,
+      "campgrounds": 38,
+      "shared": true
+    },
     "wasatch-national-forest": {
       "url": "https://www.recreation.gov/gateways/1035",
       "name": "Uinta-Wasatch-Cache National Forest",
@@ -7296,19 +7274,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "weir-farm-national-historical-park": {
-      "url": "https://www.recreation.gov/gateways/2975",
-      "name": "Weir Farm National Historical Park",
-      "id": "2975",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "wayne-national-forest": {
       "url": "https://www.recreation.gov/gateways/1079",
       "name": "Wayne National Forest",
       "id": "1079",
       "reservable": true,
       "campgrounds": 4
+    },
+    "weir-farm-national-historical-park": {
+      "url": "https://www.recreation.gov/gateways/2975",
+      "name": "Weir Farm National Historical Park",
+      "id": "2975",
+      "reservable": false,
+      "campgrounds": 0
     },
     "wenatchee-national-forest": {
       "url": "https://www.recreation.gov/gateways/16822",
@@ -7322,6 +7300,13 @@
       "url": "https://www.recreation.gov/gateways/1669",
       "name": "Wertheim National Wildlife Refuge",
       "id": "1669",
+      "reservable": false,
+      "campgrounds": 0
+    },
+    "west-sister-island-national-wildlife-refuge": {
+      "url": "https://www.recreation.gov/gateways/4000",
+      "name": "West Sister Island National Wildlife Refuge",
+      "id": "4000",
       "reservable": false,
       "campgrounds": 0
     },
@@ -7339,13 +7324,6 @@
       "reservable": true,
       "campgrounds": 9
     },
-    "west-sister-island-national-wildlife-refuge": {
-      "url": "https://www.recreation.gov/gateways/4000",
-      "name": "West Sister Island National Wildlife Refuge",
-      "id": "4000",
-      "reservable": false,
-      "campgrounds": 0
-    },
     "white-horse-hill-national-game-preserve": {
       "url": "https://www.recreation.gov/gateways/12719",
       "name": "White Horse Hill National Game Preserve",
@@ -7360,19 +7338,19 @@
       "reservable": true,
       "campgrounds": 21
     },
+    "white-river-national-forest": {
+      "url": "https://www.recreation.gov/gateways/1055",
+      "name": "White River National Forest",
+      "id": "1055",
+      "reservable": true,
+      "campgrounds": 39
+    },
     "white-sands-national-park": {
       "url": "https://www.recreation.gov/gateways/2979",
       "name": "White Sands National Park",
       "id": "2979",
       "reservable": true,
       "campgrounds": 0
-    },
-    "white-river-national-forest": {
-      "url": "https://www.recreation.gov/gateways/1055",
-      "name": "White River National Forest",
-      "id": "1055",
-      "reservable": true,
-      "campgrounds": 38
     },
     "whitman-mission-national-historic-site": {
       "url": "https://www.recreation.gov/gateways/2978",
@@ -7439,19 +7417,19 @@
       "reservable": false,
       "campgrounds": 0
     },
-    "wind-cave-national-park": {
-      "url": "https://www.recreation.gov/gateways/2980",
-      "name": "Wind Cave National Park",
-      "id": "2980",
-      "reservable": true,
-      "campgrounds": 1
-    },
     "wilsons-creek-national-battlefield": {
       "url": "https://www.recreation.gov/gateways/2981",
       "name": "Wilson's Creek National Battlefield",
       "id": "2981",
       "reservable": false,
       "campgrounds": 0
+    },
+    "wind-cave-national-park": {
+      "url": "https://www.recreation.gov/gateways/2980",
+      "name": "Wind Cave National Park",
+      "id": "2980",
+      "reservable": true,
+      "campgrounds": 1
     },
     "winema-national-forest": {
       "url": "https://www.recreation.gov/gateways/1104",
@@ -7545,6 +7523,13 @@
       "reservable": false,
       "campgrounds": 0
     },
+    "world-war-i-memorial": {
+      "url": "https://www.recreation.gov/gateways/10129432",
+      "name": "World War I Memorial",
+      "id": "10129432",
+      "reservable": false,
+      "campgrounds": 0
+    },
     "yosemite-national-park": {
       "url": "https://www.recreation.gov/gateways/2991",
       "name": "Yosemite National Park",
@@ -7586,13 +7571,6 @@
       "id": "2994",
       "reservable": true,
       "campgrounds": 3
-    },
-    "world-war-i-memorial": {
-      "url": "https://www.recreation.gov/gateways/10129432",
-      "name": "World War I Memorial",
-      "id": "10129432",
-      "reservable": false,
-      "campgrounds": 0
     }
   }
 }
