@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14T09:37:18.249Z",
+  "generated": "2026-12-28T09:29:35.751Z",
   "policy": "TRPL image-rights standard: U.S. government PD, then PD/CC0, then CC BY/BY-SA 4.0 with linked license. Never CC 3.0 or earlier, NC or ND.",
   "counts": {
     "total": 1319,
     "withCover": 1195,
     "byTier": {
-      "1": 621,
-      "2": 501,
+      "1": 620,
+      "2": 502,
       "3": 73
     },
     "missing": 124
@@ -2165,10 +2165,10 @@
       "source": "National Park Service"
     },
     "george-rogers-clark-national-historical-park": {
-      "url": "https://www.nps.gov/common/uploads/structured_data/FDF6869B-D83F-EEDD-72A14148D55A2587.jpg",
-      "title": "Vincennes Celebrates Independence Day",
-      "alt": "Fireworks over the Clark memorial",
-      "credit": "NPS Photo / Frank Doughman",
+      "url": "https://www.nps.gov/common/uploads/structured_data/F977ABEA-F4DA-9208-543271D8148AFEE0.jpg",
+      "title": "Clark Memorial on a Frosty Morning",
+      "alt": "The Clark Memorial framed by trees and branches covered in hoarfrost",
+      "credit": "NPS Photo / April Case",
       "license": "Public domain (U.S. government work)",
       "licenseUrl": null,
       "filePage": "https://www.nps.gov/gero/index.htm",
@@ -2751,10 +2751,10 @@
       "source": "National Park Service"
     },
     "independence-national-historical-park": {
-      "url": "https://www.nps.gov/common/uploads/structured_data/7AFE0115-FFFB-4779-4787C9D078489E1C.jpg",
-      "title": "The Liberty Bell",
-      "alt": "Color photo of the Liberty Bell with Independence Hall in the background.",
-      "credit": "NPS Photo",
+      "url": "https://www.nps.gov/common/uploads/structured_data/F8C20297-011F-9B36-6C2ABF42BF23868A.jpg",
+      "title": "Independence Hall in Winter",
+      "alt": "Brick building with a clock tower in a winter scene with snow on the ground",
+      "credit": "NPS photo",
       "license": "Public domain (U.S. government work)",
       "licenseUrl": null,
       "filePage": "https://www.nps.gov/inde/index.htm",
@@ -2941,10 +2941,10 @@
       "source": "National Park Service"
     },
     "katahdin-woods-and-waters-national-monument": {
-      "url": "https://www.nps.gov/common/uploads/structured_data/9D0715EF-042C-57C5-06DD61308B506587.jpg",
-      "title": "International Dark Sky Sanctuary",
-      "alt": "A blue night sky filled with stars sits over reflective water. Dark trees line the image.",
-      "credit": "NPS/ Gin Majka",
+      "url": "https://www.nps.gov/common/uploads/structured_data/2F3090DA-DBE6-EE73-B60E1B625461204E.jpg",
+      "title": "Snowshoe Through Woods",
+      "alt": "A woman snowshoes away on a snowy day.",
+      "credit": "NPS/ R. Wang",
       "license": "Public domain (U.S. government work)",
       "licenseUrl": null,
       "filePage": "https://www.nps.gov/kaww/index.htm",
@@ -3707,10 +3707,10 @@
       "source": "National Park Service"
     },
     "national-capital-parks-east": {
-      "url": "https://www.nps.gov/common/uploads/structured_data/3C82B782-1DD8-B71B-0B692035768B7064.jpg",
-      "title": "Oxon Cove Park",
-      "alt": "The red barns and outbuildings at Oxon Hill Farm",
-      "credit": "NPS photo",
+      "url": "https://www.nps.gov/common/uploads/structured_data/95881DC4-A70D-2F7B-A151C938755A4D1D.jpg",
+      "title": "Oxon Cove Park & Oxon Hill Farm",
+      "alt": "Two cows graze in a grassy field next to a red barn.",
+      "credit": "NPS / Laurel Brodsky",
       "license": "Public domain (U.S. government work)",
       "licenseUrl": null,
       "filePage": "https://www.nps.gov/nace/index.htm",
@@ -5809,6 +5809,20 @@
       "wikidata": "http://www.wikidata.org/entity/Q4775016",
       "kind": "image"
     },
+    "atchafalaya-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atchafalaya_Basin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atchafalaya_Basin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Atchafalaya Basin",
+      "alt": "A scene in the Atchafalaya Basin in Louisiana, USA, in the Sherburne Complex Wildlife Management Area, a Nature Conservancy reserve.",
+      "credit": "U.S. Army Corps of Engineers, photographer not specified or unknown",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Atchafalaya_Basin.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q4812945",
+      "kind": "image"
+    },
     "attwater-prairie-chicken-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Attwater%27s_Prairie_Chicken.jpg/1920px-Attwater%27s_Prairie_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Attwater%27s_Prairie_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6048,14 +6062,14 @@
       "kind": "image"
     },
     "cape-meares-national-wildlife-refuge": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Beautiful_cape_meares.jpg/1920px-Beautiful_cape_meares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Beautiful_cape_meares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Beautiful cape meares",
-      "alt": "A picture I took from the beach of en:Cape Meares, Oregon.",
-      "credit": "Merzperson at English Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/View_-_Cape_Meares_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/View_-_Cape_Meares_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "View - Cape Meares National Wildlife Refuge",
+      "alt": "View of Cape Meares National Wildlife Refuge",
+      "credit": "U. S. Fish and Wildlife Service",
       "license": "Public domain",
       "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Beautiful_cape_meares.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:View_-_Cape_Meares_National_Wildlife_Refuge.jpg",
       "tier": 2,
       "source": "Wikimedia Commons",
       "wikidata": "http://www.wikidata.org/entity/Q5034944",
@@ -6073,6 +6087,20 @@
       "tier": 2,
       "source": "Wikimedia Commons",
       "wikidata": "http://www.wikidata.org/entity/Q5035022",
+      "kind": "image"
+    },
+    "charles-m-russell-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Topography_of_the_Charles_M_Russell_National_Wildlife_Refuge_-_Montana_-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Topography_of_the_Charles_M_Russell_National_Wildlife_Refuge_-_Montana_-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Topography of the Charles M Russell National Wildlife Refuge - Montana - 2010",
+      "alt": "Photograph illustrating the topography of the Charles M. Russell National Wildlife Refuge in eastern Montana in the United States. The Missouri River flows through the center of the refuge, which sits",
+      "credit": "Fish and Wildlife Service, U.S. Department of the Interior",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Topography_of_the_Charles_M_Russell_National_Wildlife_Refuge_-_Montana_-_2010.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q5080495",
       "kind": "image"
     },
     "chautauqua-national-wildlife-refuge": {
@@ -6159,6 +6187,20 @@
       "wikidata": "http://www.wikidata.org/entity/Q64338743",
       "kind": "banner"
     },
+    "gallatin-national-forest": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gallatin_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gallatin_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gallatin National Forest",
+      "alt": "Gallatin National Forest, Montana, U.S. The image shows the view above the Cabin Creek Cabin in the Hebgen Lake area of the National Forest.",
+      "credit": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Gallatin_National_Forest.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q1751739",
+      "kind": "image"
+    },
     "fishlake-national-forest": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fishlake_National_Forest_Banner.jpg/1920px-Fishlake_National_Forest_Banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fishlake_National_Forest_Banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6185,6 +6227,34 @@
       "tier": 3,
       "source": "Wikimedia Commons",
       "wikidata": "http://www.wikidata.org/entity/Q4650621",
+      "kind": "image"
+    },
+    "desert-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Desert_Environment_in_the_Desert_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/Desert_Environment_in_the_Desert_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Desert Environment in the Desert National Wildlife Refuge",
+      "alt": "Desert Environment in the Desert National Wildlife Refuge.[1] Long-distance view of en:Alluvial fan; (Corn Creek Springs region).",
+      "credit": "McMahan, David - U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Desert_Environment_in_the_Desert_National_Wildlife_Refuge.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q5263981",
+      "kind": "image"
+    },
+    "eastern-neck-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Eastern-neck-island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Eastern-neck-island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eastern-neck-island",
+      "alt": "A view to the south from the Duck Inn trail at Eastern Neck Island, Wildlife Refuge, Rock Hall, MD.",
+      "credit": "Jcantroot",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Eastern-neck-island.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q5330330",
       "kind": "image"
     },
     "eastern-shore-of-virginia-national-wildlife-refuge": {
@@ -6257,20 +6327,6 @@
       "wikidata": "http://www.wikidata.org/entity/Q5566102",
       "kind": "image"
     },
-    "grays-lake-national-wildlife-refuge": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Grays_Lake_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Grays_Lake_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Grays Lake National Wildlife Refuge",
-      "alt": "Grays Lake National Wildlife Refuge, IdahoGrays Lake National Wildlife Refuge is a healthy mix of marsh, open water, wet meadow and grasslands. This rich habitat is home to the world’s largest nesting",
-      "credit": "USFWS - Pacific Region",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Grays_Lake_National_Wildlife_Refuge.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q5598364",
-      "kind": "image"
-    },
     "great-bay-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Information_Kiosk_%284150314184%29.jpg/1920px-Information_Kiosk_%284150314184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Information_Kiosk_%284150314184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6327,20 +6383,6 @@
       "wikidata": "http://www.wikidata.org/entity/Q5612027",
       "kind": "image"
     },
-    "farallon-islands-national-wildlife-refuge": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/SE_Farallon_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/SE_Farallon_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "SE Farallon Island",
-      "alt": "Photo of the South Farallon Islands (Southeast Farallon Island with Maintop Island in the foreground) in Farallon Islands National Wildlife Refuge",
-      "credit": "Jan Roletto",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:SE_Farallon_Island.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q16830139",
-      "kind": "image"
-    },
     "george-washington-national-forest": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2016-07-08_17_02_16_View_east_along_West_Virginia_State_Route_59_%28Lower_Cove_Run_Road%29_at_the_end_of_pavement_within_the_George_Washington_National_Forest_in_Hardy_County%2C_West_Virginia.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/2016-07-08_17_02_16_View_east_along_West_Virginia_State_Route_59_%28Lower_Cove_Run_Road%29_at_the_end_of_pavement_within_the_George_Washington_National_Forest_in_Hardy_County%2C_West_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6353,20 +6395,6 @@
       "tier": 3,
       "source": "Wikimedia Commons",
       "wikidata": "http://www.wikidata.org/entity/Q49329889",
-      "kind": "image"
-    },
-    "fort-ord-national-monument": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Fort_Ord_NM_%289302539654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Fort_Ord_NM_%289302539654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fort Ord NM (9302539654)",
-      "alt": "The Fort Ord National Monument holds some of the last undeveloped natural wildlands on the Monterey Peninsula. Located on the former Fort Ord military base, the Bureau of Land Management (BLM) protect",
-      "credit": "Bureau of Land Management",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Fort_Ord_NM_(9302539654).jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q140978252",
       "kind": "image"
     },
     "kasha-katuwe-tent-rocks-national-monument": {
@@ -6579,20 +6607,6 @@
       "wikidata": "http://www.wikidata.org/entity/Q1437470",
       "kind": "image"
     },
-    "los-padres-national-forest": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Padres_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Padres_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Los Padres S",
-      "alt": "View into the Los Padres National Forest; photo by Antandrus (April 2002) Jameson Reservoir is center: to the right are the Santa Ynez Mountains, to the left the Los Padres backcountry and Old Man Mou",
-      "credit": "Taken by Antandrus",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Los_Padres_S.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q3290802",
-      "kind": "image"
-    },
     "missisquoi-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wetland_at_Missisquoi_National_Wildlife_Refuge.jpg/1920px-Wetland_at_Missisquoi_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Wetland_at_Missisquoi_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6745,6 +6759,20 @@
       "tier": 2,
       "source": "Wikimedia Commons",
       "wikidata": "http://www.wikidata.org/entity/Q6864767",
+      "kind": "image"
+    },
+    "modoc-national-forest": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Modoc_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Modoc_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Modoc National Forest",
+      "alt": "Summit Trail in South Warner Wilderness, Modoc National Forest, northeastern California.",
+      "credit": "Jim Gumm",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Modoc_National_Forest.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q6889555",
       "kind": "image"
     },
     "mortenson-lake-national-wildlife-refuge": {
@@ -7125,20 +7153,6 @@
       "wikidata": "http://www.wikidata.org/entity/Q7251328",
       "kind": "image"
     },
-    "sabine-national-wildlife-refuge": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sabine_national_wildlife_refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sabine_national_wildlife_refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sabine national wildlife refuge",
-      "alt": "Sabine National Wildlife Refuge Marshlands",
-      "credit": "User:Podruznik",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Sabine_national_wildlife_refuge.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q7396170",
-      "kind": "image"
-    },
     "salt-plains-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Salt_Plains_of_Oklahoma.jpg/1920px-Salt_Plains_of_Oklahoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Salt_Plains_of_Oklahoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7151,6 +7165,48 @@
       "tier": 2,
       "source": "Wikimedia Commons",
       "wikidata": "http://www.wikidata.org/entity/Q7405913",
+      "kind": "image"
+    },
+    "san-diego-bay-national-wildlife-refuge": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Black_skimmer_%28Rynchops_niger%29_gracefully_glides_%286554870945%29.jpg/1920px-Black_skimmer_%28Rynchops_niger%29_gracefully_glides_%286554870945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Black_skimmer_%28Rynchops_niger%29_gracefully_glides_%286554870945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black skimmer (Rynchops niger) gracefully glides (6554870945)",
+      "alt": "Black skimmer (Rynchops niger) gracefully glides. In the San Diego Bay National Wildlife Refuge, on San Diego Bay in San Diego County, California. Photo (Lisa Cox/USFWS) − U.S. Fish and Wildlife Servi",
+      "credit": "Pacific Southwest Region USFWS from Sacramento, US",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Black_skimmer_(Rynchops_niger)_gracefully_glides_(6554870945).jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q7413597",
+      "kind": "image"
+    },
+    "sawtooth-national-recreation-area": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Stanley_Lake.JPG/1920px-Stanley_Lake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Stanley_Lake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stanley Lake",
+      "alt": "Stanley Lake in Sawtooth National Recreation Area in Custer County, Idaho",
+      "credit": "Fredlyfish4",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Stanley_Lake.JPG",
+      "tier": 3,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q7428703",
+      "kind": "image"
+    },
+    "seatuck-national-wildlife-refuge": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_%2816646300852%29.jpg/1920px-Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_%2816646300852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_%2816646300852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seatuck NWR - Day 1 - Long Island National Wildlife Refuge Flyover (16646300852)",
+      "alt": "Photo credit: USFWS Day 1 of Hurricane Sandy Recovery Flyovers. Long Island National Wildlife Refuge, New York. SeatuckNationalWildlifeRefugeHurricaneSandy",
+      "credit": "U. S. Fish and Wildlife Service - Northeast Region",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_(16646300852).jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q7442222",
       "kind": "image"
     },
     "florida-panther-national-wildlife-refuge": {
@@ -7176,34 +7232,6 @@
       "license": "Public domain",
       "licenseUrl": null,
       "filePage": "https://www.fws.gov/media/lesserscaup-kulmwmd-kristalundgren-043017jpg",
-      "tier": 1,
-      "source": "U.S. Fish and Wildlife Service",
-      "kind": "fws-media",
-      "review": "auto-fws"
-    },
-    "mclean-national-wildlife-refuge": {
-      "url": "https://www.fws.gov/sites/default/files/banner_images/2021-10/KL_13695624274_9ee4722fc9_o.jpg",
-      "original": "https://www.fws.gov/sites/default/files/banner_images/2021-10/KL_13695624274_9ee4722fc9_o.jpg",
-      "title": "Canada Geese.jpg",
-      "alt": "Canada Geese.jpg",
-      "credit": "Krista Lundgren/USFWS",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://www.fws.gov/media/canada-geesejpg",
-      "tier": 1,
-      "source": "U.S. Fish and Wildlife Service",
-      "kind": "fws-media",
-      "review": "auto-fws"
-    },
-    "moody-national-wildlife-refuge": {
-      "url": "https://www.fws.gov/sites/default/files/banner_images/2022-01/Moody%20NWR_Steve%20Hillebrand%2C%20USFWS.jpg",
-      "original": "https://www.fws.gov/sites/default/files/banner_images/2022-01/Moody%20NWR_Steve%20Hillebrand%2C%20USFWS.jpg",
-      "title": "Common moorhen and blue-winged teal pair",
-      "alt": "Common moorhen and blue-winged teal pair",
-      "credit": "Steve Hillebrand/USFWS",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://www.fws.gov/media/common-moorhen-and-blue-winged-teal-pair",
       "tier": 1,
       "source": "U.S. Fish and Wildlife Service",
       "kind": "fws-media",
@@ -7274,20 +7302,6 @@
       "license": "Public domain",
       "licenseUrl": null,
       "filePage": "https://www.fws.gov/media/marsh-grasses-cow-island-pti",
-      "tier": 1,
-      "source": "U.S. Fish and Wildlife Service",
-      "kind": "fws-media",
-      "review": "auto-fws"
-    },
-    "stewart-lake-national-wildlife-refuge": {
-      "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/IMG_2112.JPG",
-      "original": "https://www.fws.gov/sites/default/files/banner_images/2021-11/IMG_2112.JPG",
-      "title": "Stewart Lake.JPG",
-      "alt": "Stewart Lake.JPG",
-      "credit": "Neil Kadrmas/USFWS",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://www.fws.gov/media/stewart-lakejpg",
       "tier": 1,
       "source": "U.S. Fish and Wildlife Service",
       "kind": "fws-media",
@@ -7600,20 +7614,6 @@
       "source": "U.S. Fish and Wildlife Service",
       "kind": "fws-media",
       "review": "auto-fws"
-    },
-    "atchafalaya-national-wildlife-refuge": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atchafalaya_Basin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atchafalaya_Basin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Atchafalaya Basin",
-      "alt": "A scene in the Atchafalaya Basin in Louisiana, USA, in the Sherburne Complex Wildlife Management Area, a Nature Conservancy reserve.",
-      "credit": "U.S. Army Corps of Engineers, photographer not specified or unknown",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Atchafalaya_Basin.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q4812945",
-      "kind": "image"
     },
     "audubon-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Leopard_Frog_%2812776815014%29.jpg/1920px-Leopard_Frog_%2812776815014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8539,20 +8539,6 @@
       "kind": "search",
       "review": "auto-search"
     },
-    "charles-m-russell-national-wildlife-refuge": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Topography_of_the_Charles_M_Russell_National_Wildlife_Refuge_-_Montana_-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Topography_of_the_Charles_M_Russell_National_Wildlife_Refuge_-_Montana_-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Topography of the Charles M Russell National Wildlife Refuge - Montana - 2010",
-      "alt": "Photograph illustrating the topography of the Charles M. Russell National Wildlife Refuge in eastern Montana in the United States. The Missouri River flows through the center of the refuge, which sits",
-      "credit": "Fish and Wildlife Service, U.S. Department of the Interior",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Topography_of_the_Charles_M_Russell_National_Wildlife_Refuge_-_Montana_-_2010.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q5080495",
-      "kind": "image"
-    },
     "chase-lake-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/American_White_Pelican_Nest.jpg/1920px-American_White_Pelican_Nest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/American_White_Pelican_Nest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9337,20 +9323,6 @@
       "kind": "category",
       "review": "auto-category"
     },
-    "desert-national-wildlife-refuge": {
-      "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/Tortoise%20Large%20%20Contois_0.png",
-      "original": "https://www.fws.gov/sites/default/files/banner_images/2021-11/Tortoise%20Large%20%20Contois_0.png",
-      "title": "Desert NWR - Desert Tortoise and Cactus",
-      "alt": "Male desert tortoise standing next to a blooming beavertail cactus.",
-      "credit": "U.S. Fish and Wildlife Service",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://www.fws.gov/media/desert-nwr-desert-tortoise-and-cactus",
-      "tier": 1,
-      "source": "U.S. Fish and Wildlife Service",
-      "kind": "fws-media",
-      "review": "auto-fws"
-    },
     "desoto-national-wildlife-refuge": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Cyanocitta_cristata_FWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Cyanocitta_cristata_FWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9434,20 +9406,6 @@
       "source": "U.S. Fish and Wildlife Service",
       "kind": "fws-media",
       "review": "auto-fws"
-    },
-    "eastern-neck-national-wildlife-refuge": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Eastern-neck-island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Eastern-neck-island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eastern-neck-island",
-      "alt": "A view to the south from the Duck Inn trail at Eastern Neck Island, Wildlife Refuge, Rock Hall, MD.",
-      "credit": "Jcantroot",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Eastern-neck-island.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q5330330",
-      "kind": "image"
     },
     "egmont-key-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/Nesting%20Loggerhead%20USFWS_JLyon.JPG",
@@ -9588,6 +9546,20 @@
       "source": "Wikimedia Commons",
       "kind": "category",
       "review": "auto-category"
+    },
+    "farallon-islands-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/SE_Farallon_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/SE_Farallon_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SE Farallon Island",
+      "alt": "Photo of the South Farallon Islands (Southeast Farallon Island with Maintop Island in the foreground) in Farallon Islands National Wildlife Refuge",
+      "credit": "Jan Roletto",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:SE_Farallon_Island.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q16830139",
+      "kind": "image"
     },
     "featherstone-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/2021-07/OB%20Downy%20Woodpecker%20feeding%20on%20praying%20mantis%20egg%20case.jpg",
@@ -9743,6 +9715,20 @@
       "kind": "category",
       "review": "auto-category"
     },
+    "fort-ord-national-monument": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Fort_Ord_NM_%289302539654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Fort_Ord_NM_%289302539654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fort Ord NM (9302539654)",
+      "alt": "The Fort Ord National Monument holds some of the last undeveloped natural wildlands on the Monterey Peninsula. Located on the former Fort Ord military base, the Bureau of Land Management (BLM) protect",
+      "credit": "Bureau of Land Management",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Fort_Ord_NM_(9302539654).jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q140978252",
+      "kind": "image"
+    },
     "fort-pierre-national-grassland": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Grasslands_%2820240605-FS-CLD-1386%29.jpg/1920px-Grasslands_%2820240605-FS-CLD-1386%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Grasslands_%2820240605-FS-CLD-1386%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9840,20 +9826,6 @@
       "source": "Wikimedia Commons",
       "kind": "search",
       "review": "auto-search"
-    },
-    "gallatin-national-forest": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gallatin_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gallatin_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Gallatin National Forest",
-      "alt": "Gallatin National Forest, Montana, U.S. The image shows the view above the Cabin Creek Cabin in the Hebgen Lake area of the National Forest.",
-      "credit": "Unknown author",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Gallatin_National_Forest.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q1751739",
-      "kind": "image"
     },
     "giant-sequoia-national-monument": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/GiantSequoiaMonumentGAOA-Sequoia-JH-003_%2852358283356%29.jpg/1920px-GiantSequoiaMonumentGAOA-Sequoia-JH-003_%2852358283356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -10036,6 +10008,20 @@
       "source": "U.S. Fish and Wildlife Service",
       "kind": "fws-media",
       "review": "auto-fws"
+    },
+    "grays-lake-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Grays_Lake_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Grays_Lake_National_Wildlife_Refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grays Lake National Wildlife Refuge",
+      "alt": "Grays Lake National Wildlife Refuge, IdahoGrays Lake National Wildlife Refuge is a healthy mix of marsh, open water, wet meadow and grasslands. This rich habitat is home to the world’s largest nesting",
+      "credit": "USFWS - Pacific Region",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Grays_Lake_National_Wildlife_Refuge.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q5598364",
+      "kind": "image"
     },
     "great-dismal-swamp-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/banner_images/2021-09/FWS-Winn06.jpg",
@@ -11367,6 +11353,20 @@
       "kind": "search",
       "review": "auto-search"
     },
+    "los-padres-national-forest": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Padres_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Padres_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Los Padres S",
+      "alt": "View into the Los Padres National Forest; photo by Antandrus (April 2002) Jameson Reservoir is center: to the right are the Santa Ynez Mountains, to the left the Los Padres backcountry and Old Man Mou",
+      "credit": "Taken by Antandrus",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Los_Padres_S.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q3290802",
+      "kind": "image"
+    },
     "lost-lake-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ring-necked_pheasant_%289159348079%29.jpg/1920px-Ring-necked_pheasant_%289159348079%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ring-necked_pheasant_%289159348079%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11619,6 +11619,20 @@
       "kind": "category",
       "review": "auto-category"
     },
+    "mclean-national-wildlife-refuge": {
+      "url": "https://www.fws.gov/sites/default/files/banner_images/2021-10/KL_13695624274_9ee4722fc9_o.jpg",
+      "original": "https://www.fws.gov/sites/default/files/banner_images/2021-10/KL_13695624274_9ee4722fc9_o.jpg",
+      "title": "Canada Geese.jpg",
+      "alt": "Canada Geese.jpg",
+      "credit": "Krista Lundgren/USFWS",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://www.fws.gov/media/canada-geesejpg",
+      "tier": 1,
+      "source": "U.S. Fish and Wildlife Service",
+      "kind": "fws-media",
+      "review": "auto-fws"
+    },
     "mcnary-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/McNary_National_Wildlife_Refuge%2C_Walla_Walla_River%2C_2021.jpg/1920px-McNary_National_Wildlife_Refuge%2C_Walla_Walla_River%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/McNary_National_Wildlife_Refuge%2C_Walla_Walla_River%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11801,20 +11815,6 @@
       "kind": "category",
       "review": "auto-category"
     },
-    "modoc-national-forest": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Modoc_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Modoc_National_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Modoc National Forest",
-      "alt": "Summit Trail in South Warner Wilderness, Modoc National Forest, northeastern California.",
-      "credit": "Jim Gumm",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Modoc_National_Forest.jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q6889555",
-      "kind": "image"
-    },
     "modoc-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/Cranes%20%26%20Warner_0.jpg",
       "original": "https://www.fws.gov/sites/default/files/banner_images/2021-11/Cranes%20%26%20Warner_0.jpg",
@@ -11898,6 +11898,20 @@
       "source": "Wikimedia Commons",
       "kind": "category",
       "review": "auto-category"
+    },
+    "moody-national-wildlife-refuge": {
+      "url": "https://www.fws.gov/sites/default/files/banner_images/2022-01/Moody%20NWR_Steve%20Hillebrand%2C%20USFWS.jpg",
+      "original": "https://www.fws.gov/sites/default/files/banner_images/2022-01/Moody%20NWR_Steve%20Hillebrand%2C%20USFWS.jpg",
+      "title": "Common moorhen and blue-winged teal pair",
+      "alt": "Common moorhen and blue-winged teal pair",
+      "credit": "Steve Hillebrand/USFWS",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://www.fws.gov/media/common-moorhen-and-blue-winged-teal-pair",
+      "tier": 1,
+      "source": "U.S. Fish and Wildlife Service",
+      "kind": "fws-media",
+      "review": "auto-fws"
     },
     "morgan-brake-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/RainwaterBasinWMDMallardsBrandonJonesUSFWS.jpg",
@@ -13131,6 +13145,20 @@
       "kind": "category",
       "review": "auto-category"
     },
+    "sabine-national-wildlife-refuge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sabine_national_wildlife_refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sabine_national_wildlife_refuge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sabine national wildlife refuge",
+      "alt": "Sabine National Wildlife Refuge Marshlands",
+      "credit": "User:Podruznik",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://commons.wikimedia.org/wiki/File:Sabine_national_wildlife_refuge.jpg",
+      "tier": 2,
+      "source": "Wikimedia Commons",
+      "wikidata": "http://www.wikidata.org/entity/Q7396170",
+      "kind": "image"
+    },
     "sachuest-point-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rebuilt_road_at_Sachuest_Point_%2814649527753%29.jpg/1920px-Rebuilt_road_at_Sachuest_Point_%2814649527753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Rebuilt_road_at_Sachuest_Point_%2814649527753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -13298,20 +13326,6 @@
       "source": "Wikimedia Commons",
       "kind": "search",
       "review": "auto-search"
-    },
-    "san-diego-bay-national-wildlife-refuge": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Black_skimmer_%28Rynchops_niger%29_gracefully_glides_%286554870945%29.jpg/1920px-Black_skimmer_%28Rynchops_niger%29_gracefully_glides_%286554870945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Black_skimmer_%28Rynchops_niger%29_gracefully_glides_%286554870945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Black skimmer (Rynchops niger) gracefully glides (6554870945)",
-      "alt": "Black skimmer (Rynchops niger) gracefully glides. In the San Diego Bay National Wildlife Refuge, on San Diego Bay in San Diego County, California. Photo (Lisa Cox/USFWS) − U.S. Fish and Wildlife Servi",
-      "credit": "Pacific Southwest Region USFWS from Sacramento, US",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Black_skimmer_(Rynchops_niger)_gracefully_glides_(6554870945).jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q7413597",
-      "kind": "image"
     },
     "san-diego-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/banner_images/2022-01/Brian%20spreads%20birds%20wing.jpg",
@@ -13579,20 +13593,6 @@
       "kind": "category",
       "review": "auto-category"
     },
-    "sawtooth-national-recreation-area": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Stanley_Lake.JPG/1920px-Stanley_Lake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Stanley_Lake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Stanley Lake",
-      "alt": "Stanley Lake in Sawtooth National Recreation Area in Custer County, Idaho",
-      "credit": "Fredlyfish4",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "filePage": "https://commons.wikimedia.org/wiki/File:Stanley_Lake.JPG",
-      "tier": 3,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q7428703",
-      "kind": "image"
-    },
     "seal-beach-national-wildlife-refuge": {
       "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/WO-SL344Green%2520Sea%2520Turtle.jpg",
       "original": "https://www.fws.gov/sites/default/files/banner_images/2021-11/WO-SL344Green%2520Sea%2520Turtle.jpg",
@@ -13620,20 +13620,6 @@
       "source": "U.S. Fish and Wildlife Service",
       "kind": "fws-media",
       "review": "auto-fws"
-    },
-    "seatuck-national-wildlife-refuge": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_%2816646300852%29.jpg/1920px-Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_%2816646300852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_%2816646300852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Seatuck NWR - Day 1 - Long Island National Wildlife Refuge Flyover (16646300852)",
-      "alt": "Photo credit: USFWS Day 1 of Hurricane Sandy Recovery Flyovers. Long Island National Wildlife Refuge, New York. SeatuckNationalWildlifeRefugeHurricaneSandy",
-      "credit": "U. S. Fish and Wildlife Service - Northeast Region",
-      "license": "Public domain",
-      "licenseUrl": null,
-      "filePage": "https://commons.wikimedia.org/wiki/File:Seatuck_NWR_-_Day_1_-_Long_Island_National_Wildlife_Refuge_Flyover_(16646300852).jpg",
-      "tier": 2,
-      "source": "Wikimedia Commons",
-      "wikidata": "http://www.wikidata.org/entity/Q7442222",
-      "kind": "image"
     },
     "selawik-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Textures_of_snow_at_Selawik_National_Wildlife_Refuge_%2852827931516%29.jpg/1920px-Textures_of_snow_at_Selawik_National_Wildlife_Refuge_%2852827931516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14138,6 +14124,20 @@
       "source": "Wikimedia Commons",
       "kind": "category",
       "review": "auto-category"
+    },
+    "stewart-lake-national-wildlife-refuge": {
+      "url": "https://www.fws.gov/sites/default/files/banner_images/2021-11/IMG_2112.JPG",
+      "original": "https://www.fws.gov/sites/default/files/banner_images/2021-11/IMG_2112.JPG",
+      "title": "Stewart Lake.JPG",
+      "alt": "Stewart Lake.JPG",
+      "credit": "Neil Kadrmas/USFWS",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "filePage": "https://www.fws.gov/media/stewart-lakejpg",
+      "tier": 1,
+      "source": "U.S. Fish and Wildlife Service",
+      "kind": "fws-media",
+      "review": "auto-fws"
     },
     "stillwater-national-wildlife-refuge": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Snowy_egrets_at_Stillwater_National_Wildlife_Refuge_%2853334852753%29.jpg/1920px-Snowy_egrets_at_Stillwater_National_Wildlife_Refuge_%2853334852753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
